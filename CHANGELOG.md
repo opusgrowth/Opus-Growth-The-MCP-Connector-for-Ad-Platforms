@@ -2,6 +2,12 @@
 
 Product milestones for Opus Growth, the MCP connector for ad platforms.
 
+## 2026-12
+- **Claude connector directory:** Opus Growth is listed in Claude's connector directory
+  (https://claude.ai/directory/connectors/opus-growth). The README now adds it to Claude from there; Grok and other MCP apps still use
+  `https://mcp.opus-growth.com/mcp`.
+- **Plugin 1.5.4:** Quickstart and setup steps updated for the directory listing.
+
 ## 2026-11
 - **Plans:** the free trial is now 7 days with unlimited usage, once per person and per ad account.
   Pro ($49/month), Agency ($99/month) and All-in-One ($149/month) have unlimited usage; credits

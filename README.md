@@ -53,7 +53,9 @@ The AI reads your reports, finds waste, and even builds campaigns, but **never c
 
 **In ChatGPT:** open the published Opus Growth plugin at [opus-growth.com/chatgpt](https://opus-growth.com/chatgpt), install it, approve the Opus Growth sign-in, then start a chat with @Opus Growth.
 
-**In Claude or Grok:** add `https://mcp.opus-growth.com/mcp` as a custom connector (Claude: *Settings → Connectors → Add custom connector*; Grok: *grok.com/connectors → New Connector → Custom*), then sign in with Google.
+**In Claude:** open Opus Growth in Claude's connector directory at [claude.ai/directory/connectors/opus-growth](https://claude.ai/directory/connectors/opus-growth), add it and sign in with your Opus Growth account.
+
+**In Grok:** add `https://mcp.opus-growth.com/mcp` as a custom connector (*grok.com/connectors → New Connector → Custom*), then sign in with Google.
 
 **As a Claude plugin:** this repository is also a Claude plugin (`.claude-plugin/plugin.json`). It contains one skill (`skills/opus-growth`) and one remote MCP server, `https://mcp.opus-growth.com/mcp/claude` (`.mcp.json`), the same server as the Opus Growth connector in Claude's directory. The plugin runs no local code, hooks or scripts. Requests go only to that server, after the user signs in to Opus Growth with OAuth, and the server calls the official APIs of the ad and analytics accounts the user connects.
 
@@ -80,8 +82,9 @@ Your connector URL is **`https://mcp.opus-growth.com/mcp`**, setup takes about 6
 ## How do I connect Google Ads to ChatGPT, Claude or Grok?
 
 1. **ChatGPT:** open the published Opus Growth plugin at [opus-growth.com/chatgpt](https://opus-growth.com/chatgpt) and install it
-2. **Claude, Grok and other MCP apps:** add `https://mcp.opus-growth.com/mcp` as a custom connector (Claude: *Settings → Connectors*; Grok: *grok.com/connectors*)
-3. **Sign in** with Google (official OAuth), done in about 60 seconds
+2. **Claude:** open Opus Growth in Claude's connector directory at [claude.ai/directory/connectors/opus-growth](https://claude.ai/directory/connectors/opus-growth) and add it
+3. **Grok and other MCP apps:** add `https://mcp.opus-growth.com/mcp` as a custom connector (Grok: *grok.com/connectors*)
+4. **Sign in** with Google (official OAuth), done in about 60 seconds
 
 No code. No Google Cloud project. No developer token.
 
