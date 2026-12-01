@@ -16,7 +16,7 @@ Check whether Opus Growth tools are available to you. Depending on the app they 
 - **Claude Code:** install this plugin, or run `claude mcp add --transport http opus-growth https://mcp.opus-growth.com/mcp/claude`.
 - **Cursor:** install the Opus Growth plugin, or add `https://mcp.opus-growth.com/mcp` as a remote MCP server in Cursor Settings, then sign in when Cursor asks.
 
-The user signs in with Google the first time. A free trial with 75 credits that never expire starts automatically, with no credit card. Ad accounts are connected from the chat (for example "connect my Google Ads account") or from the panel at https://platform.opus-growth.com.
+The user signs in with Google the first time. A 7-day free trial with unlimited usage starts automatically, with no credit card. When it ends, the tools stay locked until the user chooses a plan at https://opus-growth.com/pricing/. Ad accounts are connected from the chat (for example "connect my Google Ads account") or from the panel at https://platform.opus-growth.com.
 
 ## 2. Read before you act
 
@@ -49,4 +49,4 @@ More detail per workflow is in `references/workflows.md`.
 
 ## 5. Style
 
-Speak in the user's language and in plain words, not API terms. Show money with its currency. Keep previews short: what changes, from what, to what, and the expected effect. Credits: reads are light, live changes cost a little more; the user can check their balance with `get_billing_status`.
+Speak in the user's language and in plain words, not API terms. Show money with its currency. Keep previews short: what changes, from what, to what, and the expected effect.

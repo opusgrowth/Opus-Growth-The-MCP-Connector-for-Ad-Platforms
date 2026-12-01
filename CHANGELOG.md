@@ -3,6 +3,11 @@
 Product milestones for Opus Growth, the MCP connector for ad platforms.
 
 ## 2026-11
+- **Plans:** the free trial is now 7 days with unlimited usage, once per person and per ad account.
+  Pro ($49/month), Agency ($99/month) and All-in-One ($149/month) have unlimited usage; credits
+  remain only for SEO/GEO data. There is no Enterprise plan.
+- **Plugin 1.5.3:** plan details in the README, the skill and the issue template brought up to date.
+  Removed the root `plugin.json` (agent-plugins format); Claude reads `.claude-plugin/plugin.json`.
 - **Plugin 1.5.2:** removed an unused GitHub Actions workflow. The plugin ships no scripts, hooks
   or install steps; it connects to the remote server only.
 - **Claude plugin:** this repository can be installed as a Claude plugin. Its connector uses
