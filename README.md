@@ -2,25 +2,25 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/opus-logo-light.png">
-  <img alt="Opus Growth. MCP connector to manage Google Ads with ChatGPT, Claude and Grok" src="assets/opus-logo.png" width="300">
+  <img alt="Opus Growth. MCP connector to manage Google Ads with ChatGPT, Claude, Grok and other AI apps" src="assets/opus-logo.png" width="300">
 </picture>
 
-<h1>Hosted Google Ads MCP server for ChatGPT, Claude and Grok</h1>
+<h1>Hosted Google Ads MCP server for ChatGPT, Claude, Grok and other AI apps</h1>
 
 <p><b>Hosted Google Ads MCP server. ChatGPT, Claude, Grok and other AI apps read a live account and change campaigns only after you approve a preview. No developer token.</b><br/>
-The same connection also runs Meta, Microsoft, TikTok, LinkedIn and ChatGPT Ads.<br/>
+The same connection also runs Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple, Snapchat and Reddit Ads.<br/>
 <sub>Install the ChatGPT plugin or paste one URL. No terminal, no API keys.</sub></p>
 
 <p>
 <a href="https://opus-growth.com"><img src="https://img.shields.io/badge/opus--growth.com-D97757?style=for-the-badge&logoColor=white" alt="Website"></a>
 <img src="https://img.shields.io/badge/protocol-MCP-141413?style=for-the-badge" alt="Model Context Protocol">
-<img src="https://img.shields.io/badge/5%20ad%20platforms-Live-2e7d54?style=for-the-badge" alt="Five ad platforms live">
-<img src="https://img.shields.io/badge/works%20with-ChatGPT%2C%20Claude%2C%20Grok-141413?style=for-the-badge" alt="Works with ChatGPT, Claude and Grok">
+<img src="https://img.shields.io/badge/ad%20platforms-Live-2e7d54?style=for-the-badge" alt="Ad platforms live">
+<img src="https://img.shields.io/badge/works%20with-ChatGPT%2C%20Claude%2C%20Grok%20%26%20other%20AI%20apps-141413?style=for-the-badge" alt="Works with ChatGPT, Claude, Grok and other AI apps">
 </p>
 
 <a href="https://opus-growth.com"><b>opus-growth.com&nbsp;→</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;7-day free trial, unlimited usage, no card
 
-<sub><a href="#what-is-opus-growth">What</a> · <a href="#quickstart">Quickstart</a> · <a href="#how-do-i-connect-google-ads-to-chatgpt-claude-or-grok">How it works</a> · <a href="#which-ad-platforms-does-opus-growth-support">Platforms</a> · <a href="#pricing">Pricing</a> · <a href="#is-it-safe-to-connect-my-ad-account">Security</a> · <a href="#faq">FAQ</a></sub>
+<sub><a href="#what-is-opus-growth">What</a> · <a href="#quickstart">Quickstart</a> · <a href="#how-do-i-connect-google-ads-to-chatgpt-claude-grok-or-other-ai-apps">How it works</a> · <a href="#which-ad-platforms-does-opus-growth-support">Platforms</a> · <a href="#pricing">Pricing</a> · <a href="#is-it-safe-to-connect-my-ad-account">Security</a> · <a href="#faq">FAQ</a></sub>
 
 <br/><br/>
 
@@ -32,15 +32,15 @@ The same connection also runs Meta, Microsoft, TikTok, LinkedIn and ChatGPT Ads.
 
 ## What is Opus Growth?
 
-**Opus Growth is a hosted [Google Ads MCP](https://opus-growth.com/google-ads-mcp/) server.** Google's official server is read-only and you host it yourself. Opus Growth runs on our side, needs no developer token, and previews every write before it applies. The same [MCP](https://modelcontextprotocol.io) connection also manages Meta Ads, Microsoft Advertising, TikTok Ads and LinkedIn Ads, plus Search Console, GA4, Tag Manager, Business Profile and YouTube, from ChatGPT, Claude, Grok and any MCP-compatible assistant. Connect once, then manage everything in plain language:
+**Opus Growth is a hosted [Google Ads MCP](https://opus-growth.com/google-ads-mcp/) server.** Google's official server runs on your own machine, and its write support covers only assets, video uploads and labels. Opus Growth runs on our side, needs no developer token, and previews ad account changes before they apply. The same [MCP](https://modelcontextprotocol.io) connection also manages Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus Search Console, GA4, Tag Manager, Business Profile, Merchant Center, YouTube and WordPress, from ChatGPT, Claude, Grok and other AI apps. Connect once, then manage everything in plain language:
 
 > *“How much did I spend in the last 30 days, and which campaign is profitable?”*
 > *“Find the search terms burning budget and add them as negatives.”*
 > *“Increase the budget of my best-converting campaign by 20%.”*
 
-> **In one line:** a hosted Google Ads MCP server for ChatGPT, Claude, Grok and other AI apps. It reads the live account and changes campaigns only after a preview you approve. No developer token. Meta, Microsoft, TikTok and LinkedIn Ads use the same connection.
+> **In one line:** a hosted Google Ads MCP server for ChatGPT, Claude, Grok and other AI apps. It reads the live account and changes campaigns only after a preview you approve. No developer token. Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple, Snapchat and Reddit Ads use the same connection.
 
-The AI reads your reports, finds waste, and even builds campaigns, but **never changes anything without showing you a preview and asking for your confirmation first.**
+The AI reads your reports, finds waste, and even builds campaigns, but **ad account changes are shown as a preview and need your approval.** Some actions have no preview step and run when you approve them in your AI app: uploads, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history.
 
 ## Manage Google Ads with AI, see it in action
 
@@ -73,18 +73,18 @@ The AI reads your reports, finds waste, and even builds campaigns, but **never c
 }
 ```
 
-Your connector URL is **`https://mcp.opus-growth.com/mcp`**, setup takes about 60 seconds.
+Your connector URL is **`https://mcp.opus-growth.com/mcp`**, setup takes a few minutes.
 
 <div align="center">
 <img src="assets/screens/opus-growth-connect-3-steps.png" alt="Connect Google Ads to Claude, Grok or another MCP app in three steps, copy your connector URL, paste it, sign in with Google" width="840">
 </div>
 
-## How do I connect Google Ads to ChatGPT, Claude or Grok?
+## How do I connect Google Ads to ChatGPT, Claude, Grok or other AI apps?
 
 1. **ChatGPT:** open the published Opus Growth plugin at [opus-growth.com/chatgpt](https://opus-growth.com/chatgpt) and install it
 2. **Claude:** open Opus Growth in Claude's connector directory at [claude.ai/directory/connectors/opus-growth](https://claude.ai/directory/connectors/opus-growth) and add it
 3. **Grok and other MCP apps:** add `https://mcp.opus-growth.com/mcp` as a custom connector (Grok: *grok.com/connectors*)
-4. **Sign in** with Google (official OAuth), done in about 60 seconds
+4. **Sign in** with Google (official OAuth), done
 
 No code. No Google Cloud project. No developer token.
 
@@ -98,8 +98,12 @@ No code. No Google Cloud project. No developer token.
 | **[Microsoft Advertising](https://opus-growth.com/microsoft-ads-mcp/)** (Bing) | ✅ Live |
 | **[TikTok Ads](https://opus-growth.com/tiktok-ads-mcp/)** | ✅ Live |
 | **[LinkedIn Ads](https://opus-growth.com/linkedin-ads-mcp/)** | ✅ Live |
+| **[ChatGPT Ads](https://opus-growth.com/chatgpt-ads-mcp/)** | ✅ Live |
+| **[Apple Ads](https://opus-growth.com/apple-ads-mcp/)** | ✅ Live |
+| **[Snapchat Ads](https://opus-growth.com/snapchat-ads-mcp/)** | ✅ Live |
+| **[Reddit Ads](https://opus-growth.com/reddit-ads-mcp/)** | ✅ Live |
 
-Connected Google data sources (live): **Search Console** · **Analytics (GA4)** · **Tag Manager** · **YouTube** · **Business Profile**.
+Connected Google data sources (live): **Search Console** · **Analytics (GA4)** · **Tag Manager** · **YouTube** · **Business Profile** · **Merchant Center**.
 <!-- AUTO-PLATFORMS:end -->
 
 ## Tools
@@ -111,13 +115,20 @@ Opus Growth exposes MCP tools across:
 - Microsoft Advertising (Bing)
 - TikTok Ads
 - LinkedIn Ads
+- ChatGPT Ads
+- Apple Ads
+- Snapchat Ads
+- Reddit Ads
 - Google Analytics (GA4)
 - Google Search Console
 - Google Tag Manager
 - Google Business Profile
+- Google Merchant Center
 - YouTube
+- WordPress
+- AI Server websites
 
-Every `write` tool runs as a dry-run preview first and is applied only after you approve it.
+Ad account changes are previewed and need your approval. Some actions have no preview step and run when you approve them in your AI app: uploads, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history.
 
 **[→ Full tool catalog](TOOLS.md)**
 
@@ -132,14 +143,14 @@ Every `write` tool runs as a dry-run preview first and is applied only after you
 - **Budget reallocation**, shift budget to your best-converting campaigns
 
 <!-- AUTO-SUMMARY:start -->
-Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads and LinkedIn Ads, plus the Google data sources: every connected surface and operation in one connector. Every write action is preview-and-confirm.
+Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus the Google data sources: every connected surface in one connector. Ad account changes are previewed and need your approval.
 <!-- AUTO-SUMMARY:end -->
 
 ## Beyond ads, websites and SEO, in the same chat
 
 Opus Growth isn't only for ads. The same connector also handles the work around your campaigns, so the whole loop stays in one conversation:
 
-- **Builds and hosts your website.** Describe what you want and the AI builds an SEO-ready site on your own domain, edits it and publishes it, on isolated per-customer hosting. *(AI Server: included in All-in-One with 30 GB of space, or added from the customer panel. No credits used.)*
+- **Builds and hosts your website.** Describe what you want and the AI builds an SEO-ready site on your own domain, edits it and publishes it, on isolated per-customer hosting. *(AI Server: included in All-in-One with 30 GB of space, or added from the customer panel.)*
 - **Gives your AI the SEO data it can't see on its own.** Keyword research (volume + difficulty), competitor keyword gaps, backlink profiles, live SERP analysis, ranked keywords, keyword trends, site-technology lookups, and brand-citation tracking across AI answer engines (Google AI, ChatGPT). *(SEO/GEO credits: 1,000 a month on Agency, 15,000 a month on All-in-One, extra packs from the customer panel.)*
 - **Measures real performance.** Core Web Vitals and PageSpeed for any page, free.
 
@@ -158,32 +169,32 @@ About the trial and usage: the free trial lasts 7 days and can be used once per 
 
 > Yearly billing: Pro $490, Agency $990, All-in-One $1,490 (two months free). Billed in USD via Paddle (merchant of record), cancel in one click. Start free at [opus-growth.com](https://opus-growth.com/pricing/), no credit card for the trial.
 
-## Why teams manage PPC with ChatGPT, Claude &amp; Grok
+## Why teams manage PPC with ChatGPT, Claude, Grok &amp; other AI apps
 
 | Managing ads the old way | With Opus Growth |
 | :-- | :-- |
 | Log into the Google Ads UI + Editor + spreadsheets | Ask one question in your AI chat |
 | Export to spreadsheets for reports | Instant, formatted reports |
 | Hunt for wasted spend by hand | Waste flagged automatically |
-| Risky bulk edits | Preview + one-tap confirm on every change |
-| A terminal, API keys, a dev token | One URL, one login, ~60 seconds |
+| Risky bulk edits | Preview + approval on every ad account change |
+| A terminal, API keys, a dev token | One URL, one login, a few minutes |
 
 ## How is this different from Google Ads Editor or an agency?
 
 - **vs. the Google Ads UI / Editor**. No dashboards to learn. You ask in plain language and get an answer or an action; the AI writes the query, you approve the change.
 - **vs. building your own API integration**. No Google Cloud project, no developer token, no OAuth code. Opus Growth is a hosted connector, paste one URL.
-- **vs. a marketing agency or freelancer**. Instant answers 24/7 from $49/month, and you keep full control, every change is preview-and-confirm.
+- **vs. a marketing agency or freelancer**. Instant answers 24/7 from $49/month, and you keep full control: ad account changes are previewed and need your approval.
 
 ### Built for agencies
 
-Manage multiple client accounts (Google MCC and Meta ad accounts) from one AI chat. The **Agency plan ($99/mo)** adds multi-account switching; usage is unlimited on every paid plan.
+Manage multiple client accounts (Google MCC and Meta ad accounts) from one AI chat. The **Agency plan ($99/mo)** adds multi-account switching; usage is unlimited on Pro and Agency.
 
 ## Is it safe to connect my ad account?
 
-- 🔒 **Preview + confirm** on every write, the AI can’t touch your account on its own
+- 🔒 **Preview + approval** on ad account changes, the AI can’t touch your ad account on its own; uploads, report links, website, WordPress and Search Console actions run when you approve them in your AI app
 - 📉 **Budget guardrails**, every increase is capped per change
-- 🧾 **Full audit log** of every change
-- 🔑 **Official OAuth**, tokens encrypted at rest, revoke access anytime
+- 🧾 **Full audit log** of ad account changes
+- 🔑 **Official OAuth** where the platform offers it, tokens and API keys encrypted at rest, revoke access anytime
 
 See [`SECURITY.md`](SECURITY.md) for our full security posture and disclosure policy.
 
@@ -193,11 +204,10 @@ See [`SECURITY.md`](SECURITY.md) for our full security posture and disclosure po
 
 ## Roadmap
 
-- Deeper cross-platform budget optimization across all five live networks
+- Deeper cross-platform budget optimization across every live ad network
 - Scheduled reports &amp; alerts delivered to email/Slack
-- Meta lead **form creation**, which needs a Meta permission we have not requested yet. Attaching an existing form to an ad already works.
 
-## Get started, connect your ad accounts in 5 minutes
+## Get started, connect your ad accounts in minutes
 
 <div align="center">
 
@@ -213,10 +223,10 @@ See [`SECURITY.md`](SECURITY.md) for our full security posture and disclosure po
 No. One URL and one login. No terminal, no API keys, no developer token.
 
 ### How do I connect Google Ads to ChatGPT?
-Open the published Opus Growth plugin at [opus-growth.com/chatgpt](https://opus-growth.com/chatgpt), install it, approve the Opus Growth sign-in, then start a chat with @Opus Growth and connect Google Ads with one Google sign-in. It takes about 5 minutes.
+Open the published Opus Growth plugin at [opus-growth.com/chatgpt](https://opus-growth.com/chatgpt), install it, approve the Opus Growth sign-in, then start a chat with @Opus Growth and connect Google Ads with one Google sign-in. It takes a few minutes.
 
 ### Is it safe to connect my account?
-Yes. Access is via official OAuth (we never see your password), tokens are encrypted at rest, every change is preview-and-confirm, and you can revoke access anytime.
+Yes. Access is via official OAuth where the platform offers it (we never see your password), tokens and API keys are encrypted at rest, ad account changes are previewed and need your approval, and you can revoke access anytime.
 
 ### Which AI assistants work?
 ChatGPT (published plugin), Claude, Grok, Claude Code, Cursor, Codex, and any other MCP-compatible app.
@@ -239,7 +249,11 @@ Yes, the interface and support are fully available in Turkish. Evet, arayüz ve 
 <a href="https://opus-growth.com/tiktok-ads-mcp/">TikTok Ads MCP</a> ·
 <a href="https://opus-growth.com/linkedin-ads-mcp/">LinkedIn Ads MCP</a> ·
 <a href="https://opus-growth.com/meta-ads-mcp/">Meta Ads MCP</a> ·
-<a href="https://opus-growth.com/best-mcp-for-ads/">Best MCP for ads</a> ·
+<a href="https://opus-growth.com/chatgpt-ads-mcp/">ChatGPT Ads MCP</a> ·
+<a href="https://opus-growth.com/apple-ads-mcp/">Apple Ads MCP</a> ·
+<a href="https://opus-growth.com/snapchat-ads-mcp/">Snapchat Ads MCP</a> ·
+<a href="https://opus-growth.com/reddit-ads-mcp/">Reddit Ads MCP</a> ·
+<a href="https://opus-growth.com/merchant-center-mcp/">Merchant Center MCP</a> ·
 <a href="https://opus-growth.com/windsor-ai-alternative/">Windsor.ai alternative</a>
 </sub>
 
