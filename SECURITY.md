@@ -5,14 +5,19 @@ customers, so we hold ourselves to a high bar.
 
 ## How we protect your accounts
 
-- **Official OAuth only.** We never see or store your platform password. Access is
-  granted through Google / Meta / LinkedIn OAuth and can be revoked by you at any time.
-- **Encrypted at rest.** Access & refresh tokens are stored encrypted.
-- **Preview + confirm.** Every write action shows a dry-run preview and applies only
-  after your explicit confirmation. The AI can never change an account on its own.
+- **Official OAuth where the platform offers it.** We never see or store your platform
+  password. Where a platform has no OAuth sign-in, the credential you create is stored
+  encrypted: API keys (ChatGPT Ads) and the WordPress plugin token. You can revoke access
+  at any time.
+- **Encrypted at rest.** Access & refresh tokens, API keys and plugin tokens are stored encrypted.
+- **Preview + approval.** Ad account changes are shown as a preview first and apply only
+  after your approval. Some actions have no preview step and run when you approve them
+  in your AI app: uploads, report links, website, WordPress and Search Console actions,
+  and deleting stored SEO rank history. The AI cannot change an ad account on its own.
 - **Budget guardrails.** Budget increases are capped per change.
-- **Audit log.** Every change is recorded.
-- **HTTPS everywhere**, strict security headers (HSTS, CSP, X-Frame-Options).
+- **Audit log.** Every ad account change is recorded.
+- **HTTPS everywhere**, security headers including HSTS and a Content Security Policy
+  with frame-ancestors.
 
 ## Reporting a vulnerability
 

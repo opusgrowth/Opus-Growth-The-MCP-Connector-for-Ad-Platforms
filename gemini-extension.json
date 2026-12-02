@@ -1,0 +1,11 @@
+{
+  "name": "opus-growth",
+  "version": "2.0.10",
+  "description": "Report on and manage Google Ads, Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat, Reddit and ChatGPT Ads, plus GA4, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube, WordPress, AI Server websites and SEO. Ad-account changes are previewed and applied only after you approve them; website, WordPress and Search Console actions run when you approve them in your AI app.",
+  "mcpServers": {
+    "opus-growth": {
+      "httpUrl": "https://mcp.opus-growth.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -4,18 +4,22 @@ Product milestones for Opus Growth, the MCP connector for ad platforms.
 
 ## 2026-12
 - **Claude connector directory:** Opus Growth is listed in Claude's connector directory
-  (https://claude.ai/directory/connectors/opus-growth). The README now adds it to Claude from there; Grok and other MCP apps still use
-  `https://mcp.opus-growth.com/mcp`.
-- **Plugin 1.5.4:** Quickstart and setup steps updated for the directory listing.
+  (https://claude.ai/directory/connectors/opus-growth). The README adds it to Claude from there; Grok and other MCP apps
+  use `https://mcp.opus-growth.com/mcp`.
+- **Plugin 2.0.10:** one skill per platform and task (setup, connect, reporting, optimisation, launch and each ad
+  platform) instead of a single skill. Safety wording matches what the tools do: ad-account changes are previewed and
+  applied only after approval; website, WordPress and Search Console actions run when you approve them in your AI app.
+  Setup steps point to each app's own instructions instead of showing install commands.
 
 ## 2026-11
-- **Plans:** the free trial is now 7 days with unlimited usage, once per person and per ad account.
-  Pro ($49/month), Agency ($99/month) and All-in-One ($149/month) have unlimited usage; credits
-  remain only for SEO/GEO data. There is no Enterprise plan.
-- **Plugin 1.5.3:** plan details in the README, the skill and the issue template brought up to date.
-  Removed the root `plugin.json` (agent-plugins format); Claude reads `.claude-plugin/plugin.json`.
-- **Plugin 1.5.2:** removed an unused GitHub Actions workflow. The plugin ships no scripts, hooks
-  or install steps; it connects to the remote server only.
+- **Apple Ads**, **Snapchat Ads** and **Reddit Ads** are live for everyone (November 21), with
+  ChatGPT, Claude, Grok and other AI apps.
+- **Google Merchant Center** is live for everyone (November 16) after Google approved the
+  Merchant Center access scope.
+- **Plans:** the free plan is now a **7-day free trial** with unlimited usage, every feature and one
+  ad account per platform, no card. It can be used once per person and per ad account; when it ends,
+  tools and the panel are locked until you choose a plan and nothing is charged automatically.
+  **Pro** and **Agency** now have unlimited usage; SEO/GEO credits stay for SEO research. Prices are unchanged.
 - **Claude plugin:** this repository can be installed as a Claude plugin. Its connector uses
   `https://mcp.opus-growth.com/mcp/claude`, the same server as the Opus Growth listing in Claude's directory.
 
@@ -23,8 +27,11 @@ Product milestones for Opus Growth, the MCP connector for ad platforms.
 - **Plans:** Free ($0, 75 credits that never expire), Pro ($49/month), Agency ($99/month) and
   All-in-One ($149/month). Agency now includes 1,000 SEO/GEO credits every month. All-in-One adds
   an AI Server with 30 GB, 15,000 SEO/GEO credits every month and one WordPress site.
-- **Enterprise** is now priced on request: contact us for seats, roles and central billing.
 - **Cursor plugin:** this repository can be installed as a Cursor plugin (connector plus skill).
+
+## 2026-09
+- **Meta lead forms:** creating a new lead form is available (September 6), after Meta approved
+  the `pages_manage_ads` permission.
 
 ## 2026-08
 - **Meta Ads (Facebook & Instagram)** cleared App Review and is live on every plan at no extra
@@ -35,7 +42,6 @@ Product milestones for Opus Growth, the MCP connector for ad platforms.
 - **Google Business Profile** is live. Manage locations, business information, hours,
   categories, photos and updates from chat.
 - **LinkedIn Ads** and **TikTok Ads** cleared platform review and are live.
-- **Enterprise plan** added alongside Pro and Agency.
 - Free trial changed to **75 credits that never expire**, replacing the time limited trial.
 - Billing moved to Paddle as merchant of record.
 

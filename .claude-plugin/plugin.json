@@ -1,8 +1,7 @@
 {
   "name": "opus-growth",
-  "displayName": "Opus Growth",
-  "version": "1.5.4",
-  "description": "Report on and manage Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads and ChatGPT Ads, plus GA4, Search Console and Tag Manager, from Claude. Every change is previewed and applied only after you confirm.",
+  "version": "2.0.10",
+  "description": "Report on and manage Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, Apple Ads, Snapchat Ads, Reddit Ads and ChatGPT Ads, plus GA4, Search Console, Tag Manager and Merchant Center, from Claude. Ad-account changes are previewed and applied only after you approve them; website, WordPress and Search Console actions run when you approve them in your AI app.",
   "author": {
     "name": "Opus Growth",
     "url": "https://opus-growth.com"
@@ -11,9 +10,6 @@
   "repository": "https://github.com/opusgrowth/Opus-Growth-The-MCP-Connector-for-Ad-Platforms",
   "license": "MIT",
   "privacyPolicyUrl": "https://opus-growth.com/legal/privacy/",
-  "termsOfServiceUrl": "https://opus-growth.com/legal/terms/",
-  "documentationUrl": "https://platform.opus-growth.com/docs",
-  "supportUrl": "https://opus-growth.com/legal/contact/",
   "keywords": [
     "advertising",
     "google-ads",

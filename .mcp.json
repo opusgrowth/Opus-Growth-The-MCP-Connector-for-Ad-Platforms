@@ -1,6 +1,8 @@
 {
-  "opus-growth": {
-    "type": "http",
-    "url": "https://mcp.opus-growth.com/mcp/claude"
+  "mcpServers": {
+    "opus-growth": {
+      "type": "http",
+      "url": "https://mcp.opus-growth.com/mcp"
+    }
   }
 }
