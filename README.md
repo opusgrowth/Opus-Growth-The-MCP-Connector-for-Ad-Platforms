@@ -143,7 +143,7 @@ Campaign, budget, bid and targeting changes are previewed and apply only when co
 - **Budget reallocation**, shift budget to your best-converting campaigns
 
 <!-- AUTO-SUMMARY:start -->
-Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus the Google data sources: every connected surface in one connector. Campaign, budget, bid and targeting changes are previewed and need your approval.
+Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus the Google data sources: every connected surface in one connector. Ad account changes are previewed and need your approval.
 <!-- AUTO-SUMMARY:end -->
 
 ## Beyond ads, websites and SEO, in the same chat
