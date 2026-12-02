@@ -10,12 +10,14 @@ customers, so we hold ourselves to a high bar.
   encrypted: API keys (ChatGPT Ads) and the WordPress plugin token. You can revoke access
   at any time.
 - **Encrypted at rest.** Access & refresh tokens, API keys and plugin tokens are stored encrypted.
-- **Preview + approval.** Ad account changes are shown as a preview first and apply only
-  after your approval. Some actions have no preview step and run when you approve them
-  in your AI app: uploads, report links, website, WordPress and Search Console actions,
-  and deleting stored SEO rank history. The AI cannot change an ad account on its own.
-- **Budget guardrails.** Budget increases are capped per change.
-- **Audit log.** Every ad account change is recorded.
+- **Preview + confirmation.** Campaign, budget, bid, targeting and other ad setting changes
+  return a preview first and apply only when the tool is called again with confirmation.
+  Some actions run without a preview step: media uploads to ad accounts, report links,
+  website, WordPress and Search Console actions, and deleting stored SEO rank history.
+  Whether your AI app asks you before it runs a tool depends on that app and its settings.
+- **Budget guardrails.** Budget increases on existing campaigns and ad groups are capped per
+  change and within 24 hours.
+- **Audit log.** Changes made to ad accounts through Opus Growth are recorded.
 - **HTTPS everywhere**, security headers including HSTS and a Content Security Policy
   with frame-ancestors.
 

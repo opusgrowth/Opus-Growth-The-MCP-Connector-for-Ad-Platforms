@@ -6,6 +6,9 @@ Product milestones for Opus Growth, the MCP connector for ad platforms.
 - **Claude connector directory:** Opus Growth is listed in Claude's connector directory
   (https://claude.ai/directory/connectors/opus-growth). The README adds it to Claude from there; Grok and other MCP apps
   use `https://mcp.opus-growth.com/mcp`.
+- **Plugin 2.0.11:** the security wording names exactly which actions return a preview (campaign, budget, bid and
+  targeting changes) and which run without one (media uploads, report links, website, WordPress and Search Console
+  actions); budget caps and the audit log are described as they work.
 - **Plugin 2.0.10:** one skill per platform and task (setup, connect, reporting, optimisation, launch and each ad
   platform) instead of a single skill. Safety wording matches what the tools do: ad-account changes are previewed and
   applied only after approval; website, WordPress and Search Console actions run when you approve them in your AI app.

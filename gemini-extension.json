@@ -1,7 +1,7 @@
 {
   "name": "opus-growth",
-  "version": "2.0.10",
-  "description": "Report on and manage Google Ads, Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat, Reddit and ChatGPT Ads, plus GA4, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube, WordPress, AI Server websites and SEO. Ad-account changes are previewed and applied only after you approve them; website, WordPress and Search Console actions run when you approve them in your AI app.",
+  "version": "2.0.11",
+  "description": "Report on and manage Google Ads, Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat, Reddit and ChatGPT Ads, plus GA4, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube, WordPress, AI Server websites and SEO. Campaign, budget, bid and targeting changes return a preview first and apply only when confirmed. Media uploads to ad accounts, report links and website, WordPress and Search Console actions run without a preview step.",
   "mcpServers": {
     "opus-growth": {
       "httpUrl": "https://mcp.opus-growth.com/mcp"

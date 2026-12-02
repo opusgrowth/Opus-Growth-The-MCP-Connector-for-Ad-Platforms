@@ -40,7 +40,7 @@ The same connection also runs Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple,
 
 > **In one line:** a hosted Google Ads MCP server for ChatGPT, Claude, Grok and other AI apps. It reads the live account and changes campaigns only after a preview you approve. No developer token. Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple, Snapchat and Reddit Ads use the same connection.
 
-The AI reads your reports, finds waste, and even builds campaigns, but **ad account changes are shown as a preview and need your approval.** Some actions have no preview step and run when you approve them in your AI app: uploads, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history.
+The AI reads your reports, finds waste, and even builds campaigns, but **campaign, budget, bid and targeting changes are shown as a preview and apply only when confirmed.** Some actions run without a preview step: media uploads to ad accounts, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history.
 
 ## Manage Google Ads with AI, see it in action
 
@@ -128,7 +128,7 @@ Opus Growth exposes MCP tools across:
 - WordPress
 - AI Server websites
 
-Ad account changes are previewed and need your approval. Some actions have no preview step and run when you approve them in your AI app: uploads, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history.
+Campaign, budget, bid and targeting changes are previewed and apply only when confirmed. Some actions run without a preview step: media uploads to ad accounts, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history.
 
 **[→ Full tool catalog](TOOLS.md)**
 
@@ -143,7 +143,7 @@ Ad account changes are previewed and need your approval. Some actions have no pr
 - **Budget reallocation**, shift budget to your best-converting campaigns
 
 <!-- AUTO-SUMMARY:start -->
-Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus the Google data sources: every connected surface in one connector. Ad account changes are previewed and need your approval.
+Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus the Google data sources: every connected surface in one connector. Campaign, budget, bid and targeting changes are previewed and apply only when confirmed.
 <!-- AUTO-SUMMARY:end -->
 
 ## Beyond ads, websites and SEO, in the same chat
@@ -176,14 +176,14 @@ About the trial and usage: the free trial lasts 7 days and can be used once per 
 | Log into the Google Ads UI + Editor + spreadsheets | Ask one question in your AI chat |
 | Export to spreadsheets for reports | Instant, formatted reports |
 | Hunt for wasted spend by hand | Waste flagged automatically |
-| Risky bulk edits | Preview + approval on every ad account change |
+| Risky bulk edits | Preview + confirmation on campaign, budget, bid and targeting changes |
 | A terminal, API keys, a dev token | One URL, one login, a few minutes |
 
 ## How is this different from Google Ads Editor or an agency?
 
 - **vs. the Google Ads UI / Editor**. No dashboards to learn. You ask in plain language and get an answer or an action; the AI writes the query, you approve the change.
 - **vs. building your own API integration**. No Google Cloud project, no developer token, no OAuth code. Opus Growth is a hosted connector, paste one URL.
-- **vs. a marketing agency or freelancer**. Instant answers 24/7 from $49/month, and you keep full control: ad account changes are previewed and need your approval.
+- **vs. a marketing agency or freelancer**. Instant answers 24/7 from $49/month, and you keep full control: campaign, budget, bid and targeting changes are previewed and apply only when confirmed.
 
 ### Built for agencies
 
@@ -191,9 +191,9 @@ Manage multiple client accounts (Google MCC and Meta ad accounts) from one AI ch
 
 ## Is it safe to connect my ad account?
 
-- 🔒 **Preview + approval** on ad account changes, the AI can’t touch your ad account on its own; uploads, report links, website, WordPress and Search Console actions run when you approve them in your AI app
-- 📉 **Budget guardrails**, every increase is capped per change
-- 🧾 **Full audit log** of ad account changes
+- 🔒 **Preview + confirmation** for campaign, budget, bid and targeting changes; media uploads, report links and website, WordPress and Search Console actions run without a preview step
+- 📉 **Budget guardrails**: increases on existing budgets are capped per change and within 24 hours
+- 🧾 **Audit log** of ad account changes made through Opus Growth
 - 🔑 **Official OAuth** where the platform offers it, tokens and API keys encrypted at rest, revoke access anytime
 
 See [`SECURITY.md`](SECURITY.md) for our full security posture and disclosure policy.
@@ -226,7 +226,7 @@ No. One URL and one login. No terminal, no API keys, no developer token.
 Open the published Opus Growth plugin at [opus-growth.com/chatgpt](https://opus-growth.com/chatgpt), install it, approve the Opus Growth sign-in, then start a chat with @Opus Growth and connect Google Ads with one Google sign-in. It takes a few minutes.
 
 ### Is it safe to connect my account?
-Yes. Access is via official OAuth where the platform offers it (we never see your password), tokens and API keys are encrypted at rest, ad account changes are previewed and need your approval, and you can revoke access anytime.
+Yes. Access is via official OAuth where the platform offers it (we never see your password), tokens and API keys are encrypted at rest, campaign, budget, bid and targeting changes are previewed and need confirmation, and you can revoke access anytime.
 
 ### Which AI assistants work?
 ChatGPT (published plugin), Claude, Grok, Claude Code, Cursor, Codex, and any other MCP-compatible app.
