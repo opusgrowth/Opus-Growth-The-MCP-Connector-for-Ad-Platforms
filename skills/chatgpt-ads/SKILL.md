@@ -13,7 +13,8 @@ are in the account currency.
 ## Connecting
 
 `connect_chatgpt_ads` takes the account's Ads API key from OpenAI Ads Manager > Settings > Ads API
-key. Each key belongs to one ad account; connect one key per account. `manage_chatgpt_ads_accounts`
+key. Each key belongs to one ad account; connect one key per account. Tell the user the key goes to
+Opus Growth, which stores it encrypted and sends it only to OpenAI's Ads API. `manage_chatgpt_ads_accounts`
 lists, checks or changes the default of connected accounts.
 
 ## How ChatGPT ads are matched and shown

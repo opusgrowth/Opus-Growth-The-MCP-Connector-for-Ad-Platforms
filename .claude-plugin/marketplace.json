@@ -8,7 +8,7 @@
     {
       "name": "opus-growth",
       "source": "./",
-      "version": "2.0.12",
+      "version": "2.0.13",
       "description": "Report on and manage Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, Apple Ads, Snapchat Ads, Reddit Ads and ChatGPT Ads, plus GA4, Search Console, Tag Manager and Merchant Center, from Claude. Every change to an ad account, a website or public content returns a preview first and applies only after you confirm. Connection links, support reports and data reads run without a preview."
     }
   ]

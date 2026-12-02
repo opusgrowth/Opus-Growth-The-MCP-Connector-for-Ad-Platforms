@@ -56,7 +56,10 @@ something (`site_redirects`, `site_dns_records`, `site_restore`, `site_db_restor
 ## Forms and email
 
 Contact form messages: `site_form_submissions`. The email relay that delivers them:
-`hosting_configure_site_smtp` (called with only the server it shows the current setup). Form data
+`hosting_configure_site_smtp` (called with only the server it shows the current setup). It needs the
+Gmail or Yandex app password of the sending account, which Opus Growth stores encrypted and uses only
+for that relay; leave `smtp_pass` empty so the user types it on the secure page from `setup_url`
+instead of in the chat. Form data
 is personal data: show only what the user asks for.
 
 ## Database

@@ -9,7 +9,7 @@
 
 <p><b>Hosted Google Ads MCP server. ChatGPT, Claude, Grok and other AI apps read a live account and change campaigns only after you approve a preview. No developer token.</b><br/>
 The same connection also runs Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple, Snapchat and Reddit Ads.<br/>
-<sub>Install the ChatGPT plugin or paste one URL. No terminal, no API keys.</sub></p>
+<sub>Install the ChatGPT plugin or paste one URL. No terminal, no developer token.</sub></p>
 
 <p>
 <a href="https://opus-growth.com"><img src="https://img.shields.io/badge/opus--growth.com-D97757?style=for-the-badge&logoColor=white" alt="Website"></a>
@@ -177,7 +177,7 @@ About the trial and usage: the free trial lasts 7 days and can be used once per 
 | Export to spreadsheets for reports | Instant, formatted reports |
 | Hunt for wasted spend by hand | Waste flagged automatically |
 | Risky bulk edits | Preview + confirmation on campaign, budget, bid and targeting changes |
-| A terminal, API keys, a dev token | One URL, one login, a few minutes |
+| A terminal, a developer token, your own Google Cloud project | One URL, one login, a few minutes |
 
 ## How is this different from Google Ads Editor or an agency?
 
@@ -195,9 +195,18 @@ Manage multiple client accounts (Google MCC and Meta ad accounts) from one AI ch
 - 🔒 **In Claude** (the Claude plugin and the Claude directory connector), every change to an ad account, a website or public content shows a preview first and applies only after you confirm
 - 📉 **Budget guardrails**: increases on existing budgets are capped per change and within 24 hours
 - 🧾 **Audit log** of ad account changes made through Opus Growth
-- 🔑 **Official OAuth** where the platform offers it, tokens and API keys encrypted at rest, revoke access anytime
+- 🔑 **Official OAuth** where the platform offers it; the few keys and app passwords we receive are listed under [Credentials Opus Growth receives](#credentials-opus-growth-receives), stored encrypted, and you can revoke access anytime
 
 See [`SECURITY.md`](SECURITY.md) for our full security posture and disclosure policy.
+
+## Credentials Opus Growth receives
+
+Opus Growth runs on our own servers (opus-growth.com, with the connector at mcp.opus-growth.com). Each credential below goes only to Opus Growth, is stored encrypted, and is used only with the service it belongs to:
+
+- **Sign-in tokens** for Google (Google Ads, Analytics, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube), Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat and Reddit. You sign in on each platform's own page and the platform issues the token to Opus Growth, so we never see that password.
+- **ChatGPT Ads API key.** OpenAI Ads has no sign-in for other apps, so you create a key in OpenAI Ads Manager > Settings > Ads API and give it to Opus Growth (`connect_chatgpt_ads`). We check it against your ad account before saving it and send it only to OpenAI's Ads API. You can replace or remove it at any time.
+- **WordPress connector token.** The Opus Growth Connector plugin on your WordPress site provides it, and we use it only to reach that site.
+- **Email app password for a website contact form** (AI Server). To send your site's form messages through your own Gmail or Yandex account, the relay needs that account's app password, not your normal password. You can type it on a secure Opus Growth page instead of in the chat. We use it only to send through that provider's mail server to the address you choose.
 
 ## Works with ChatGPT, Claude, Grok &amp; any MCP-compatible app
 
@@ -221,13 +230,13 @@ See [`SECURITY.md`](SECURITY.md) for our full security posture and disclosure po
 ## FAQ
 
 ### Do I need to code?
-No. One URL and one login. No terminal, no API keys, no developer token.
+No. One URL and one login. No terminal and no developer token. ChatGPT Ads is the one ad platform that connects with an API key, which you create in OpenAI Ads Manager.
 
 ### How do I connect Google Ads to ChatGPT?
 Open the published Opus Growth plugin at [opus-growth.com/chatgpt](https://opus-growth.com/chatgpt), install it, approve the Opus Growth sign-in, then start a chat with @Opus Growth and connect Google Ads with one Google sign-in. It takes a few minutes.
 
 ### Is it safe to connect my account?
-Yes. Access is via official OAuth where the platform offers it (we never see your password), tokens and API keys are encrypted at rest, campaign, budget, bid and targeting changes are previewed and need confirmation, and you can revoke access anytime.
+Yes. Access is via official OAuth where the platform offers it (you sign in on the platform's own page, so we never see that password), the few keys and app passwords you give us are listed under [Credentials Opus Growth receives](#credentials-opus-growth-receives), all credentials are encrypted at rest, campaign, budget, bid and targeting changes are previewed and need confirmation, and you can revoke access anytime.
 
 ### Which AI assistants work?
 ChatGPT (published plugin), Claude, Grok, Claude Code, Cursor, Codex, and any other MCP-compatible app.
