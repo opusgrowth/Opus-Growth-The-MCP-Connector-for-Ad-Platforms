@@ -14,7 +14,8 @@ Most WordPress changes apply at once: `wordpress_create_post`, `wordpress_update
 `wordpress_set_seo`, `wordpress_link_translations`, `wordpress_users`,
 `wordpress_install_plugin`, `wordpress_manage_plugin`, `wordpress_option`,
 `wordpress_set_performance`, `wordpress_purge_cache`, `wordpress_update_connector` and
-`wordpress_woo_create_product` have no `confirm` and no preview. Before calling one, write the
+`wordpress_woo_create_product` may apply at once without a preview (Claude's directory connector
+returns a preview first and applies them with `confirm=true`). Before calling one, write the
 exact change for the user (post, field, old and new value) and wait for their approval. Only the
 operations with `confirm` (for example `wordpress_bulk_replace`, `wordpress_theme_file`,
 `wordpress_set_tracking`, `wordpress_terms`) preview first with `confirm=false`.

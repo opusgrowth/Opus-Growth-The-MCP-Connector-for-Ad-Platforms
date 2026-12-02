@@ -33,7 +33,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_linkedin_post_ad` | linkedin_ads_create | Wants to sponsor a LinkedIn Company Page post or dark post as an ad. |
 | `create_linkedin_text_ad` | linkedin_ads_create | Wants a LinkedIn text ad for a text ad campaign. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

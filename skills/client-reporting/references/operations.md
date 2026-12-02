@@ -24,7 +24,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 |---|---|---|
 | `looker_studio_settings` | reports_edit | Wants to read or change the branding and connection settings of their Looker Studio report. |
 
-## Change, pause or delete: applies at once, no preview (describe the exact change and get the user's approval first)
+## Change, pause or delete: may apply at once, without a preview (describe the exact change and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

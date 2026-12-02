@@ -22,7 +22,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `merchant_center_create_product` | merchant_center_create | Wants to add a new product to Merchant Center. |
 | `merchant_center_link_google_ads` | merchant_center_create | Wants to link their Merchant Center account to a Google Ads account for Shopping or Performance Max campaigns. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

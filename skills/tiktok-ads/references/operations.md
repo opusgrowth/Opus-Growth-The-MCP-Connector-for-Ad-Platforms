@@ -49,7 +49,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `upload_tiktok_image` | tiktok_ads_create | Wants to upload an image from a public URL to TikTok for ads. |
 | `upload_tiktok_video` | tiktok_ads_create | Wants to upload a video from a public URL to TikTok for ads. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

@@ -104,14 +104,20 @@ exists). There are two kinds:
 - **With a `confirm` parameter.** Call it first with `confirm=false`: that is a dry run that
   changes nothing and returns the exact preview. Show the user the before and after values, then
   call again with `confirm=true` only after the user clearly agrees to that specific change.
-- **Without `confirm`.** The call applies at once; there is no preview, and `confirm=false` is
-  refused rather than treated as a dry run. Examples: most WordPress edits
+- **Without `confirm` of its own.** On a connection that runs such an operation directly, the call
+  applies at once: there is no preview, and `confirm=false` is refused rather than treated as a dry
+  run. Claude's directory connector (`https://mcp.opus-growth.com/mcp/claude`, also used by the Claude
+  plugin) adds a required `confirm` to these operations: there a call without it, or with
+  `confirm=false`, returns a preview (`preview: true`, `applied: false`) and changes nothing, and
+  `confirm=true` applies it. `operation_help` shows which form this connection uses: a required
+  `confirm` in the schema means preview first. Examples: most WordPress edits
   (`wordpress_update_post`, `wordpress_manage_plugin`, `wordpress_option`), AI Server file edits,
   deploys and rebuilds (`site_edit_file`, `site_write_file`, `hosting_deploy_site_zip`,
   `site_rebuild`), Search Console crawl requests and sitemap submissions, Meta image and video
-  uploads, `google_ads_shareable_report_link` and the paid SEO add-on queries. First write the
-  exact change for the user (what, where, old and new value), get their explicit approval, then
-  call it once. Each area's list of operations marks these as "applies at once".
+  uploads and `google_ads_shareable_report_link`; the paid SEO add-on queries only read and never
+  preview. Either way, first write the exact change for the user (what, where, old and new value)
+  and get their explicit approval; then call it once, or, where a preview comes back, call again
+  with `confirm=true`. Each area's list of operations marks these as "may apply at once".
 - An earlier "go ahead" for a different change does not count. One change, one approval. Do not
   bundle unrelated changes into one approval.
 - After applying, read the object back (`list_entities`, the platform's list or get tool) and

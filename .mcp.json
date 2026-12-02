@@ -2,7 +2,7 @@
   "mcpServers": {
     "opus-growth": {
       "type": "http",
-      "url": "https://mcp.opus-growth.com/mcp"
+      "url": "https://mcp.opus-growth.com/mcp/claude"
     }
   }
 }

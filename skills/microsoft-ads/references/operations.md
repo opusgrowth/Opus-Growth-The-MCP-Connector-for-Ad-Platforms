@@ -40,7 +40,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_microsoft_responsive_search_ad` | microsoft_ads_create | Wants a new responsive search ad in a Microsoft Advertising ad group. |
 | `create_microsoft_uet_tag` | microsoft_ads_create | Wants a new Microsoft UET tag for conversion tracking. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

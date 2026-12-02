@@ -21,7 +21,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `select_ad_account` | google_ads_edit | Asks to authorize another ad account of an already connected Google Ads, Meta, LinkedIn, TikTok, Microsoft, Apple Ads, Snapchat or Reddit Ads login, typically after a tool returned account_not_authorized. |
 | `select_google_resource` | google_ads_edit | Wants to switch which Business Profile location, Search Console property, Google Analytics property, YouTube channel or Tag Manager container Opus Growth works on. |
 
-## Change, pause or delete: applies at once, no preview (describe the exact change and get the user's approval first)
+## Change, pause or delete: may apply at once, without a preview (describe the exact change and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

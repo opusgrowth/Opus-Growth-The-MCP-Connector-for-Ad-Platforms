@@ -11,7 +11,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `youtube_top_videos` | youtube_read | Wants the most-watched videos of a YouTube channel. |
 | `youtube_traffic_sources` | youtube_read | Asks how viewers find their YouTube videos. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

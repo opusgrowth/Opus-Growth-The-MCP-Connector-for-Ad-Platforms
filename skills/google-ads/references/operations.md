@@ -73,7 +73,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `google_ads_create_website_audience` | google_ads_create | Wants a Google Ads remarketing audience of people who visited specific website pages. |
 | `google_ads_upload_image_asset` | google_ads_create | Wants to upload an image to the Google Ads asset library for Performance Max, display ads or image extensions. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|
@@ -131,7 +131,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `google_ads_upload_offline_conversions` | google_ads_edit | Wants to send sales or qualified leads from their CRM to Google Ads as offline conversions. |
 | `select_ad_account` | google_ads_edit | Asks to authorize another ad account of an already connected Google Ads, Meta, LinkedIn, TikTok, Microsoft, Apple Ads, Snapchat or Reddit Ads login, typically after a tool returned account_not_authorized. |
 
-## Change, pause or delete: applies at once, no preview (describe the exact change and get the user's approval first)
+## Change, pause or delete: may apply at once, without a preview (describe the exact change and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

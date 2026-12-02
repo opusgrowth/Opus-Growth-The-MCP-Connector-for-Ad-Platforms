@@ -25,7 +25,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `gbp_upload_video` | business_profile_create | Wants to add a video to their Google Business Profile. |
 | `google_ads_add_location_assets` | business_profile_create | Wants to attach Google Business Profile location assets (address, map pin, directions) to Google Ads campaigns. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

@@ -22,7 +22,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `wordpress_woo_orders` | wordpress_read | Wants recent WooCommerce orders. |
 | `wordpress_woo_products` | wordpress_read | Wants WooCommerce products with price and stock. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|
@@ -44,7 +44,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `wordpress_test_contact_form` | wordpress_edit | Wants to send a test entry to a Contact Form 7 form. |
 | `wordpress_theme_file` | wordpress_edit | Wants to read or edit the files of the active WordPress theme. |
 
-## Change, pause or delete: applies at once, no preview (describe the exact change and get the user's approval first)
+## Change, pause or delete: may apply at once, without a preview (describe the exact change and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

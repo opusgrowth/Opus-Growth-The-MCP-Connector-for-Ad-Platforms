@@ -26,7 +26,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_gtm_variable` | tag_manager_create | Wants a new user-defined variable in a Google Tag Manager workspace. |
 | `create_gtm_workspace` | tag_manager_create | Wants a new Google Tag Manager workspace to stage changes. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

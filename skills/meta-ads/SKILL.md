@@ -94,7 +94,8 @@ week can restart it. So:
    `create_meta_post_ad` (existing Page post), `create_meta_instagram_post_ad` (existing post or
    Reel: get its id with `find_instagram_media_id` from the link), `create_meta_dynamic_ad`
    (catalog). Images and videos first via `upload_meta_image` / `upload_meta_video` (these
-   upload at once, with no preview; confirm the file with the user first). A video ad
+   may upload at once without a preview; confirm the file with the user first, and if a preview
+   comes back, call again with `confirm=true`). A video ad
    needs a cover image, taken from the video automatically; a video still processing at Meta
    can fail this, so retry after a minute. `preview_meta_ad` shows the ad before publishing.
 4. Everything is created paused and goes through Meta review. Read back with `list_meta_ads`.

@@ -53,7 +53,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_meta_video_ad` | meta_ads_create | Wants a Meta video ad from an uploaded video or a video URL. |
 | `create_meta_website_audience` | meta_ads_create | Wants a Meta retargeting audience of website visitors tracked by a pixel. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

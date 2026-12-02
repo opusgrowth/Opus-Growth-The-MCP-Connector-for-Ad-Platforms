@@ -33,7 +33,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_snapchat_creative` | snapchat_ads_create | Wants a new Snapchat creative from uploaded media. |
 | `upload_snapchat_media` | snapchat_ads_create | Wants to upload an image or video to a Snapchat ad account for creatives. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

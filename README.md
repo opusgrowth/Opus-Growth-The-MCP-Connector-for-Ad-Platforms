@@ -32,7 +32,7 @@ The same connection also runs Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple,
 
 ## What is Opus Growth?
 
-**Opus Growth is a hosted [Google Ads MCP](https://opus-growth.com/google-ads-mcp/) server.** Google's official server runs on your own machine, and its write support covers only assets, video uploads and labels. Opus Growth runs on our side, needs no developer token, and previews ad account changes before they apply. The same [MCP](https://modelcontextprotocol.io) connection also manages Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus Search Console, GA4, Tag Manager, Business Profile, Merchant Center, YouTube and WordPress, from ChatGPT, Claude, Grok and other AI apps. Connect once, then manage everything in plain language:
+**Opus Growth is a hosted [Google Ads MCP](https://opus-growth.com/google-ads-mcp/) server.** Google's official server runs on your own machine, and its write support covers only assets, video uploads and labels. Opus Growth runs on our side, needs no developer token, and previews campaign, budget, bid and targeting changes before they apply. The same [MCP](https://modelcontextprotocol.io) connection also manages Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus Search Console, GA4, Tag Manager, Business Profile, Merchant Center, YouTube and WordPress, from ChatGPT, Claude, Grok and other AI apps. Connect once, then manage everything in plain language:
 
 > *“How much did I spend in the last 30 days, and which campaign is profitable?”*
 > *“Find the search terms burning budget and add them as negatives.”*
@@ -40,7 +40,7 @@ The same connection also runs Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple,
 
 > **In one line:** a hosted Google Ads MCP server for ChatGPT, Claude, Grok and other AI apps. It reads the live account and changes campaigns only after a preview you approve. No developer token. Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple, Snapchat and Reddit Ads use the same connection.
 
-The AI reads your reports, finds waste, and even builds campaigns, but **campaign, budget, bid and targeting changes are shown as a preview and apply only when confirmed.** Some actions run without a preview step: media uploads to ad accounts, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history.
+The AI reads your reports, finds waste, and even builds campaigns, but **campaign, budget, bid and targeting changes are shown as a preview and apply only when confirmed.** Some actions run without a preview step: media uploads to ad accounts, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history. In Claude, through the Claude plugin or the Claude directory connector, these actions also show a preview first and apply only after you confirm.
 
 ## Manage Google Ads with AI, see it in action
 
@@ -128,7 +128,7 @@ Opus Growth exposes MCP tools across:
 - WordPress
 - AI Server websites
 
-Campaign, budget, bid and targeting changes are previewed and apply only when confirmed. Some actions run without a preview step: media uploads to ad accounts, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history.
+Campaign, budget, bid and targeting changes are previewed and apply only when confirmed. Some actions run without a preview step: media uploads to ad accounts, report links, website, WordPress and Search Console actions, and deleting stored SEO rank history. In Claude, through the Claude plugin or the Claude directory connector, these actions also show a preview first and apply only after you confirm.
 
 **[→ Full tool catalog](TOOLS.md)**
 
@@ -143,7 +143,7 @@ Campaign, budget, bid and targeting changes are previewed and apply only when co
 - **Budget reallocation**, shift budget to your best-converting campaigns
 
 <!-- AUTO-SUMMARY:start -->
-Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus the Google data sources: every connected surface in one connector. Campaign, budget, bid and targeting changes are previewed and apply only when confirmed.
+Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus the Google data sources: every connected surface in one connector. Campaign, budget, bid and targeting changes are previewed and need your approval.
 <!-- AUTO-SUMMARY:end -->
 
 ## Beyond ads, websites and SEO, in the same chat
@@ -160,7 +160,7 @@ Because it's one connector, you can research the keywords, build the landing pag
 
 | Plan | Price | For | What you get |
 | :-- | :-- | :-- | :-- |
-| **Free trial** | **$0 for 7 days** | Anyone who wants to try first | Unlimited usage for 7 days · one ad account per platform · every ad tool, live changes included · preview and approval on every change · email support |
+| **Free trial** | **$0 for 7 days** | Anyone who wants to try first | Unlimited usage for 7 days · one ad account per platform · every ad tool, live changes included · preview and approval on campaign, budget, bid and targeting changes · email support |
 | **Pro** | **$49 / month** | One business running its own ads | Unlimited usage · one ad account per platform · Data Studio (Looker Studio) reports under your own brand · priority support from a person |
 | **Agency** | **$99 / month** | Agencies and freelancers managing several clients | Unlimited usage · every client account through your manager account (MCC) · 1,000 SEO/GEO credits every month · a dedicated account manager and priority support |
 | **All-in-One** | **$149 / month** | Running ads, websites and SEO/GEO on one subscription | Everything in Agency · an AI Server with 30 GB for your websites · 15,000 SEO/GEO credits every month · one WordPress site managed from the chat |
@@ -192,6 +192,7 @@ Manage multiple client accounts (Google MCC and Meta ad accounts) from one AI ch
 ## Is it safe to connect my ad account?
 
 - 🔒 **Preview + confirmation** for campaign, budget, bid and targeting changes; media uploads, report links and website, WordPress and Search Console actions run without a preview step
+- 🔒 **In Claude** (the Claude plugin and the Claude directory connector), every change to an ad account, a website or public content shows a preview first and applies only after you confirm
 - 📉 **Budget guardrails**: increases on existing budgets are capped per change and within 24 hours
 - 🧾 **Audit log** of ad account changes made through Opus Growth
 - 🔑 **Official OAuth** where the platform offers it, tokens and API keys encrypted at rest, revoke access anytime

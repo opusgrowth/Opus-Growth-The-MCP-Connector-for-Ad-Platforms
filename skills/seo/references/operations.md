@@ -43,7 +43,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `seo_site_technologies` | seo_create | Wants the technologies and public contact details detected on a website. |
 | `seo_technical_audit` | seo_create | Wants technical, performance and on-page checks for one URL from the SEO add-on. |
 
-## Change, pause or delete: applies at once, no preview (describe the exact change and get the user's approval first)
+## Change, pause or delete: may apply at once, without a preview (describe the exact change and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

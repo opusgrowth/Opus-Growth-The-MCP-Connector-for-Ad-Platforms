@@ -28,8 +28,9 @@ Follow the `opus-growth` skill for dates. Pick the format first; they are differ
 - Recent days are incomplete (conversion lag). A report run on the 1st for the previous month is
   fine; one run mid-week for "this week" is partial.
 - Never put another client's data or account names into a report.
-- `google_ads_shareable_report_link` has no `confirm`: one call creates a public page that anyone
-  with the link can open without signing in. Say so and get the user's approval before calling
+- `google_ads_shareable_report_link` may create its page in one call, without a preview (Claude's
+  directory connector returns a preview first and creates it with `confirm=true`). The page is public:
+  anyone with the link can open it without signing in. Say so and get the user's approval before calling
   it, and share the link only with the people the user names.
 
 ## Agencies

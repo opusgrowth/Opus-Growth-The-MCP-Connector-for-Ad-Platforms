@@ -29,7 +29,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `ga4_create_web_data_stream` | google_analytics_create | Wants a web data stream and its measurement ID (G-…) for a website in a Google Analytics 4 property. |
 | `gsc_add_site` | search_console_create | Wants to add a website property to Search Console. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|
@@ -45,7 +45,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `gsc_delete_sitemap` | search_console_edit | Wants to remove a submitted sitemap from Search Console. |
 | `select_google_resource` | google_ads_edit | Wants to switch which Business Profile location, Search Console property, Google Analytics property, YouTube channel or Tag Manager container Opus Growth works on. |
 
-## Change, pause or delete: applies at once, no preview (describe the exact change and get the user's approval first)
+## Change, pause or delete: may apply at once, without a preview (describe the exact change and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

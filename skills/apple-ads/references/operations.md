@@ -51,7 +51,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_apple_location_group` | apple_ads_create | Wants a new Apple Maps location group for ad group targeting. |
 | `upload_apple_asset` | apple_ads_create | Wants to upload an image as an Apple Ads asset, for example a brand image for Apple Maps. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

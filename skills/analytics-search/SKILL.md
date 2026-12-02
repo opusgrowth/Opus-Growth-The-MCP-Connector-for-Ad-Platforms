@@ -7,8 +7,9 @@ description: Google Analytics 4 and Google Search Console with Opus Growth - tra
 
 Follow the `opus-growth` skill. These sources are read mostly. Key events, custom dimensions, the
 Ads link, adding a property and deleting a sitemap preview first (`confirm=false`).
-`gsc_request_indexing` and `gsc_submit_sitemap` have no `confirm` and run at once: name the exact
-URLs or sitemap and get the user's approval before calling them.
+`gsc_request_indexing` and `gsc_submit_sitemap` may run at once without a preview (Claude's directory
+connector returns a preview first and runs them with `confirm=true`): name the exact URLs or sitemap
+and get the user's approval before calling them.
 
 ## Google Analytics 4
 

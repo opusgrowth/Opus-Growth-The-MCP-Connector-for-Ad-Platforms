@@ -1,6 +1,6 @@
 ---
 name: ai-server
-description: Websites hosted on Opus Growth AI Server: building, editing and publishing sites on the user's own hosting server, deploying a zip, rebuilding Next.js or Vite sites, redirects, blocked paths, headers, DNS records, form submissions and email relay, database backups, snapshots and releases, screenshots and the Google tag gateway. Use for any question or change on a website hosted with Opus Growth.
+description: "Websites hosted on Opus Growth AI Server: building, editing and publishing sites on the user's own hosting server, deploying a zip, rebuilding Next.js or Vite sites, redirects, blocked paths, headers, DNS records, form submissions and email relay, database backups, snapshots and releases, screenshots and the Google tag gateway. Use for any question or change on a website hosted with Opus Growth."
 ---
 
 # AI Server websites
@@ -9,7 +9,8 @@ Follow the `opus-growth` skill for approvals. AI Server is the user's own hostin
 or more websites. `hosting_list_servers` and `hosting_list_sites` list them; `site_info` shows
 address, status and disk use. Every change is on the live site.
 
-These operations apply at once, with no `confirm` and no preview: `site_edit_file`,
+These operations may apply at once, without a preview (Claude's directory connector returns a preview
+first and applies them with `confirm=true`): `site_edit_file`,
 `site_write_file`, `site_fetch`, `site_rebuild`, `hosting_deploy_site_zip`, `site_db_backup`,
 `hosting_configure_site_smtp` and `hosting_create_trial_site`. Before calling one, tell the user
 exactly what will change (file, text, site) and wait for their approval. The others that change

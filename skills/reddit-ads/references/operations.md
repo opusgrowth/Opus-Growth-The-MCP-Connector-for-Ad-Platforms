@@ -42,7 +42,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `send_reddit_conversion_events` | reddit_ads_create | Wants to send conversion events to Reddit's Conversions API for a pixel. |
 | `upload_reddit_creative_assets` | reddit_ads_create | Wants to add images, videos, headlines or calls to action to a Reddit profile's asset library. |
 
-## Add or run: applies at once, no preview (describe it and get the user's approval first)
+## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|

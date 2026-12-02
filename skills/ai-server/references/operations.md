@@ -42,7 +42,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `site_restore` | ai_server_edit | Wants to restore their hosted website, or one file or folder, from an automatic snapshot. |
 | `site_tag_gateway` | ai_server_edit | Wants to read, enable or remove a first-party Google tag gateway on their hosted website. |
 
-## Change, pause or delete: applies at once, no preview (describe the exact change and get the user's approval first)
+## Change, pause or delete: may apply at once, without a preview (describe the exact change and get the user's approval first; if a preview comes back, call again with confirm=true)
 
 | Operation | Tool | Use it when |
 |---|---|---|
