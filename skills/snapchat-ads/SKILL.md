@@ -65,7 +65,7 @@ for read-only reporting).
   bid, and bids pass a safety check (allow_high_bid=true only on purpose).
 - New: `create_snapchat_campaign` (always PAUSED), `create_snapchat_ad_squad` (exactly one of a
   daily or a lifetime budget; targeting must include a location) and `create_snapchat_ad`
-  (PAUSED unless status="ACTIVE"). Snapchat reviews every new ad.
+  (always PAUSED). Snapchat reviews every new ad.
   An ad squad without `conversion_window` gets SWIPE_28DAY_VIEW_1DAY, and Snapchat returns a
   warning (sub_request_warnings) instead of an error; set the window on purpose for conversion
   goals and mention the default when it was applied.

@@ -7,8 +7,8 @@ description: Reddit Ads with Opus Growth - ad accounts, campaigns, ad groups and
 
 Follow the `opus-growth` skill for approvals, dates and budgets. Every Reddit operation that
 changes something has `confirm`: it previews first (confirm=false) and applies only after the user
-approves (confirm=true). Read before you write. New campaigns, ad groups and ads are created
-PAUSED unless asked to launch.
+approves (confirm=true). Read before you write. New campaigns, ad groups and ads are always
+created PAUSED.
 
 ## Find the account
 

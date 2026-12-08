@@ -3,25 +3,598 @@
   "authorUrl": "https://opus-growth.com",
   "category": "business",
   "cloudEndpoint": "https://mcp.opus-growth.com/mcp",
-  "description": "Manage Google, Meta, Microsoft, TikTok, and LinkedIn Ads from AI assistants through one hosted MCP connector with approval-gated changes.",
+  "description": "Report on and manage Google Ads, Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat, Reddit and ChatGPT Ads, plus GA4, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube, WordPress, AI Server websites and SEO. Campaign, budget, bid and targeting changes return a preview first and apply only when confirmed. Media uploads to ad accounts, report links and website, WordPress and Search Console actions run without a preview step.",
   "homepage": "https://opus-growth.com",
   "icon": "https://opus-growth.com/icon-512.png",
   "identifier": "opusgrowth-opus-growth-ads-mcp",
   "name": "Opus Growth",
   "tags": [
     "advertising",
-    "analytics",
+    "ppc",
     "google-ads",
     "meta-ads",
     "microsoft-advertising",
     "tiktok-ads",
     "linkedin-ads",
-    "ppc"
+    "apple-ads",
+    "snapchat-ads",
+    "reddit-ads",
+    "chatgpt-ads",
+    "google-analytics",
+    "search-console",
+    "seo"
   ],
   "tools": [
     {
-      "name": "describe",
-      "description": "Describe the advertising platforms, capabilities, and tools available to the authenticated Opus Growth user.",
+      "name": "get_connection_status",
+      "description": "Lists the advertising, analytics and website services the user has connected, with each service's connection page.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "account_snapshot",
+      "description": "One overview of a single ad account: every campaign with its dates, lifetime and recent performance, and account totals.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "get_report",
+      "description": "Performance metrics (spend, clicks, impressions, conversions and more) from any connected ad, analytics or search platform, optionally split by level or dimension.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "list_entities",
+      "description": "Lists campaigns, ad groups or ad sets, ads or keywords of one connected ad platform with their IDs, status and dates.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "search",
+      "description": "Finds connected ad accounts by name or ID.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "fetch",
+      "description": "Returns the details of an account found by search: name, ID, platform, and currency, status and time zone where reported.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "ai_server_read",
+      "description": "Reads AI Server websites data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "ai_server_create",
+      "description": "Adds new items in AI Server websites. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "ai_server_edit",
+      "description": "Changes, pauses, removes or deletes existing items in AI Server websites. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "apple_ads_read",
+      "description": "Reads Apple Ads data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "apple_ads_create",
+      "description": "Adds new items in Apple Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "apple_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Apple Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "business_profile_read",
+      "description": "Reads Google Business Profile data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "business_profile_create",
+      "description": "Adds new items in Google Business Profile. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "business_profile_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Google Business Profile. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "chatgpt_ads_read",
+      "description": "Reads ChatGPT Ads data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "chatgpt_ads_create",
+      "description": "Adds new items in ChatGPT Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "chatgpt_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in ChatGPT Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "google_ads_read",
+      "description": "Reads Google Ads data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "google_ads_create",
+      "description": "Adds new items in Google Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "google_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Google Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "google_analytics_read",
+      "description": "Reads Google Analytics 4 data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "google_analytics_create",
+      "description": "Adds new items in Google Analytics 4. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "linkedin_ads_read",
+      "description": "Reads LinkedIn Ads data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "linkedin_ads_create",
+      "description": "Adds new items in LinkedIn Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "linkedin_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in LinkedIn Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "merchant_center_read",
+      "description": "Reads Google Merchant Center data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "merchant_center_create",
+      "description": "Adds new items in Google Merchant Center. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "meta_ads_read",
+      "description": "Reads Meta Ads (Facebook and Instagram) data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "meta_ads_create",
+      "description": "Adds new items in Meta Ads (Facebook and Instagram). Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "meta_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Meta Ads (Facebook and Instagram). Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "microsoft_ads_read",
+      "description": "Reads Microsoft Advertising data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "microsoft_ads_create",
+      "description": "Adds new items in Microsoft Advertising. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "microsoft_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Microsoft Advertising. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "opus_growth_read",
+      "description": "Reads Opus Growth account, connections and support data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "reddit_ads_read",
+      "description": "Reads Reddit Ads data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "reddit_ads_create",
+      "description": "Adds new items in Reddit Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "reddit_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Reddit Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "reports_read",
+      "description": "Reads Cross-platform reports data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "reports_create",
+      "description": "Adds new items in Cross-platform reports. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "reports_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Cross-platform reports. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "search_console_read",
+      "description": "Reads Google Search Console data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "search_console_create",
+      "description": "Adds new items in Google Search Console. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "search_console_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Google Search Console. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "seo_read",
+      "description": "Reads SEO Intelligence data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "seo_create",
+      "description": "Adds new items in SEO Intelligence. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "snapchat_ads_read",
+      "description": "Reads Snapchat Ads data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "snapchat_ads_create",
+      "description": "Adds new items in Snapchat Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "snapchat_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Snapchat Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "tag_manager_read",
+      "description": "Reads Google Tag Manager data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "tag_manager_create",
+      "description": "Adds new items in Google Tag Manager. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "tag_manager_edit",
+      "description": "Changes, pauses, removes or deletes existing items in Google Tag Manager. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "tiktok_ads_read",
+      "description": "Reads TikTok Ads data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "tiktok_ads_create",
+      "description": "Adds new items in TikTok Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "tiktok_ads_edit",
+      "description": "Changes, pauses, removes or deletes existing items in TikTok Ads. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "wordpress_read",
+      "description": "Reads WordPress data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "wordpress_create",
+      "description": "Adds new items in WordPress. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "wordpress_edit",
+      "description": "Changes, pauses, removes or deletes existing items in WordPress. Set operation and params; operation_help returns each operation's parameters.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "youtube_read",
+      "description": "Reads YouTube data. Nothing is changed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "ga4_link_google_ads",
+      "description": "Links a Google Analytics 4 property to a Google Ads account. Returns a preview first and applies only when confirmed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "merchant_center_update_product",
+      "description": "Changes a Merchant Center product's title, description, price, availability, image or other attributes. Returns a preview first and applies only when confirmed.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "opus_growth_report_issue",
+      "description": "Reports a tool failure or unexpected behaviour to Opus Growth support.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "seo_rank_untrack",
+      "description": "Stops the daily re-measurement of tracked keywords or a domain; stored history is kept unless deletion is requested.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": true
+      }
+    },
+    {
+      "name": "operation_help",
+      "description": "Returns the complete parameter schema of one Opus Growth operation, or finds operations for a task described in plain words.",
       "inputSchema": {
         "type": "object",
         "properties": {},
@@ -29,5 +602,5 @@
       }
     }
   ],
-  "version": "2.0.13"
+  "version": "2.0.15"
 }

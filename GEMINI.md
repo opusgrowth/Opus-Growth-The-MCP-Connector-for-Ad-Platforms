@@ -113,7 +113,7 @@ exists). There are two kinds:
   `confirm` in the schema means preview first. Examples: most WordPress edits
   (`wordpress_update_post`, `wordpress_manage_plugin`, `wordpress_option`), AI Server file edits,
   deploys and rebuilds (`site_edit_file`, `site_write_file`, `hosting_deploy_site_zip`,
-  `site_rebuild`), Search Console crawl requests and sitemap submissions, Meta image and video
+  `site_rebuild`), Search Console sitemap submissions and Indexing API notifications, Meta image and video
   uploads and `google_ads_shareable_report_link`; the paid SEO add-on queries only read and never
   preview. Either way, first write the exact change for the user (what, where, old and new value)
   and get their explicit approval; then call it once, or, where a preview comes back, call again
@@ -123,8 +123,8 @@ exists). There are two kinds:
 - After applying, read the object back (`list_entities`, the platform's list or get tool) and
   confirm what the platform actually holds. Some platform APIs answer "success" and still ignore
   a field (a TikTok bid sent without its bid type is one known case); the read-back is the proof.
-- New campaigns are created paused (LinkedIn: draft; TikTok: ad group disabled). Say so, and
-  enable only when the user asks.
+- New campaigns, ad groups/ad sets and ads are always created paused (LinkedIn: draft; TikTok:
+  disabled). Say so, and enable only when the user asks, with the platform's status operation.
 
 ## Money
 
@@ -165,7 +165,7 @@ The complete list of this area's operations, what each is for and the tool that 
 Read the area file before working in that area: it has the platform rules and the limits verified in real accounts. Each area's operations file lists every operation of the area.
 
 - **ai-server** (skills/ai-server/SKILL.md; operations: skills/ai-server/references/operations.md): Websites hosted on Opus Growth AI Server: building, editing and publishing sites on the user's own hosting server, deploying a zip, rebuilding Next.js or Vite sites, redirects, blocked paths, headers, DNS records, form submissions and email relay, database backups, snapshots and releases, screenshots and the Google tag gateway. Use for any question or change on a website hosted with Opus Growth.
-- **analytics-search** (skills/analytics-search/SKILL.md; operations: skills/analytics-search/references/operations.md): Google Analytics 4 and Google Search Console with Opus Growth - traffic and key events by channel, source and landing page, organic queries and pages, index status and crawl requests, sitemaps, and how paid and organic fit together. Use for website traffic, SEO performance in Search Console or indexing problems.
+- **analytics-search** (skills/analytics-search/SKILL.md; operations: skills/analytics-search/references/operations.md): Google Analytics 4 and Google Search Console with Opus Growth - traffic and key events by channel, source and landing page, organic queries and pages, index status, sitemaps, and how paid and organic fit together. Use for website traffic, SEO performance in Search Console or indexing problems.
 - **apple-ads** (skills/apple-ads/SKILL.md; operations: skills/apple-ads/references/operations.md): Apple Ads (formerly Apple Search Ads) with Opus Growth - ad accounts, App Store and Apple Maps campaigns, ad groups, keywords and negative keywords, ads and creatives, performance and search term reports, impression share, search term popularity, Apple's recommendations and keyword suggestions, app eligibility and rejection reasons, change history, and changes to status, budgets, bids and keywords. Use for any Apple Ads or App Store ads question or change.
 - **business-profile** (skills/business-profile/SKILL.md; operations: skills/business-profile/references/operations.md): Google Business Profile (Google Maps listing) with Opus Growth - locations, details, hours, categories, services, photos and videos, posts, reviews and replies, verification, performance insights and the searches people use to find the business. Use for local visibility, Maps listings, reviews or Business Profile questions and changes.
 - **chatgpt-ads** (skills/chatgpt-ads/SKILL.md; operations: skills/chatgpt-ads/references/operations.md): ChatGPT Ads (OpenAI Ads) with Opus Growth - connecting an ad account with its API key, campaigns, ad groups, context hints, bids, chat card ads, spend limits, conversion pixels and events, insights and delivery diagnosis. Use for any ChatGPT Ads or OpenAI Ads question or change. Covers who sees ChatGPT ads, how matching works without keywords, and why an ad gets no impressions.

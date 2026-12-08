@@ -116,7 +116,7 @@ exists). There are two kinds:
   `confirm` in the schema means preview first. Examples: most WordPress edits
   (`wordpress_update_post`, `wordpress_manage_plugin`, `wordpress_option`), AI Server file edits,
   deploys and rebuilds (`site_edit_file`, `site_write_file`, `hosting_deploy_site_zip`,
-  `site_rebuild`), Search Console crawl requests and sitemap submissions, Meta image and video
+  `site_rebuild`), Search Console sitemap submissions and Indexing API notifications, Meta image and video
   uploads and `google_ads_shareable_report_link`; the paid SEO add-on queries only read and never
   preview. Either way, first write the exact change for the user (what, where, old and new value)
   and get their explicit approval; then call it once, or, where a preview comes back, call again
@@ -126,8 +126,8 @@ exists). There are two kinds:
 - After applying, read the object back (`list_entities`, the platform's list or get tool) and
   confirm what the platform actually holds. Some platform APIs answer "success" and still ignore
   a field (a TikTok bid sent without its bid type is one known case); the read-back is the proof.
-- New campaigns are created paused (LinkedIn: draft; TikTok: ad group disabled). Say so, and
-  enable only when the user asks.
+- New campaigns, ad groups/ad sets and ads are always created paused (LinkedIn: draft; TikTok:
+  disabled). Say so, and enable only when the user asks, with the platform's status operation.
 
 ## Money
 

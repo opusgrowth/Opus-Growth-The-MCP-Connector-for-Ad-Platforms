@@ -68,10 +68,9 @@ many accounts in one report.
    paused.
 4. **Search build-out.** `google_ads_create_ad_group`, `google_ads_add_keywords` (per-item match
    type with `text|EXACT`), `google_ads_create_responsive_search_ad` with at least 8-10 distinct
-   headlines and 3-4 descriptions and real display paths (path1/path2). Status: inside a new,
-   paused campaign create the ad ENABLED (the paused campaign already prevents spend; paused ads
-   would block the launch later). In a campaign that is already running, an ENABLED ad serves at
-   once; create it paused unless the user wants it live now.
+   headlines and 3-4 descriptions and real display paths (path1/path2). Ad groups and
+   ads are always created paused, like campaigns. Launching means turning on the campaign, each ad
+   group and each ad with their status operations, after the user has reviewed them.
 5. **Extensions are not optional for Search.** `google_ads_add_extension_assets`: at least 4
    sitelinks, 4 callouts, a structured snippet, and a call asset when calls matter. Brand name and
    logo: `business_name` / `logo_asset_id` at creation, later `google_ads_set_business_name` /

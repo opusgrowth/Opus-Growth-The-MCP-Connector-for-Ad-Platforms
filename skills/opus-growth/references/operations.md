@@ -6,7 +6,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 
 | Operation | Tool | Use it when |
 |---|---|---|
-| `fetch` | own tool | You need the details (name, id, currency, status) of an account returned by search. |
+| `fetch` | own tool | You need the details (name, id, platform, currency and status where reported) of an account returned by search. |
 | `get_connection_status` | own tool | You need to know which advertising, analytics and website services the user has connected, for example before choosing a platform. |
 | `google_ads_instant_audit` | opus_growth_read | Wants a fast first audit of a Google Ads account: spend on search terms without recorded conversions, impression share lost to rank and conversion tracking problems. |
 | `list_google_ads_accounts` | opus_growth_read | Wants their connected Google Ads accounts. |

@@ -37,7 +37,6 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `site_db_restore` | ai_server_edit | Wants to restore their hosted website's database from a backup. |
 | `site_dns_records` | ai_server_edit | Wants to list or edit DNS records of a domain whose DNS is hosted on Opus Growth. |
 | `site_headers` | ai_server_edit | Wants to list or change the HTTP response headers of their hosted website. |
-| `site_purge_cache` | ai_server_edit | An old copy of a page, image or file of their hosted website is still being served after it was deleted or replaced. |
 | `site_redirects` | ai_server_edit | Wants to manage 301 redirects on their hosted website. |
 | `site_restore` | ai_server_edit | Wants to restore their hosted website, or one file or folder, from an automatic snapshot. |
 | `site_tag_gateway` | ai_server_edit | Wants to read, enable or remove a first-party Google tag gateway on their hosted website. |
@@ -52,5 +51,6 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `site_db_backup` | ai_server_edit | Wants a backup of their hosted website's database. |
 | `site_edit_file` | ai_server_edit | Wants a small exact-text edit in a file of their hosted website. |
 | `site_fetch` | ai_server_edit | Wants to download a file from a public URL onto their hosted website, optionally resizing or converting images. |
+| `site_purge_cache` | ai_server_edit | An old copy of a page, image or file of their hosted website is still being served after it was deleted or replaced, and the edge cache needs clearing. |
 | `site_rebuild` | ai_server_edit | Wants to rebuild and republish a Next.js, Vite or CRA site from the source kept on the server. |
 | `site_write_file` | ai_server_edit | Wants to create or overwrite a text file on their hosted website. |

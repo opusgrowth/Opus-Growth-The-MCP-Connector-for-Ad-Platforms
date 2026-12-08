@@ -79,7 +79,7 @@ AI answers vary run to run; judge on repeated measurements, not one answer.
    internal links from the crawl.
 3. Content gaps last: topics competitors rank for, written to the content brief's intent.
 On WordPress apply fixes with the `wordpress` skill; on AI Server sites with the `ai-server`
-skill; ask Google to recrawl with `gsc_request_indexing` (what it does per page: the
+skill; tell Google about the changed pages with `gsc_request_indexing` (what it does per page: the
 `analytics-search` skill).
 
 ## Past changes (dated)

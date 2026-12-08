@@ -43,8 +43,8 @@ never serves, even under an active campaign; activate it with `update_linkedin_c
    300 members) and the bid range with `linkedin_bid_recommendations`.
    LinkedIn requires an end date when a total budget is set. If none is given, Opus Growth sets
    the end 90 days ahead (Opus Growth's default, not LinkedIn's), so the budget is spread over
-   90 days; pass the real end date for short campaigns. Created as a draft unless the user asks
-   to launch. Campaigns created here are declared non-political (LinkedIn requires the
+   90 days; pass the real end date for short campaigns. Always created as a draft (ads too);
+   the user's review comes before turning it on. Campaigns created here are declared non-political (LinkedIn requires the
    declaration); political ads are created in Campaign Manager.
 3. Ads:
    - **Image and post ads**: `create_linkedin_page_post` posts the user's own text, with an

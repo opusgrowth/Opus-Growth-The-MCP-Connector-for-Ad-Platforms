@@ -7,8 +7,8 @@ description: TikTok Ads with Opus Growth - campaigns, ad groups, ads, Spark ads 
 
 Follow the `opus-growth` skill for preview, confirm, dates and budgets. Structure: campaign
 (objective, optional budget) → ad group (targeting, placements, budget, optimization, bidding)
-→ ad (identity + creative). A campaign alone never spends; ad groups are created disabled and
-ads paused.
+→ ad (identity + creative). Campaigns and ad groups are created disabled and ads
+paused.
 
 ## Which tool
 

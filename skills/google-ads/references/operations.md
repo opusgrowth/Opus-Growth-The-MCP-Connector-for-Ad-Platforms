@@ -7,7 +7,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | Operation | Tool | Use it when |
 |---|---|---|
 | `account_snapshot` | own tool | Wants one overview of a single ad account on Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Advertising, ChatGPT Ads, Apple Ads, Snapchat Ads or Reddit Ads: every campaign with its dates, lifetime and recent performance, and account totals. |
-| `ad_library_competitor_ads` | google_ads_read | Wants to see the live ads a competitor brand or domain runs, from the public Google, Meta or LinkedIn ad library. |
+| `ad_library_competitor_ads` | google_ads_read | Wants to see the ads a competitor brand or domain runs in the public Google, Meta and LinkedIn ad libraries, or which of them run longest or started recently. |
 | `get_report` | own tool | Wants performance metrics (spend, clicks, impressions, conversions and more) from a connected platform: Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Advertising, ChatGPT Ads, Apple Ads, Snapchat Ads, Reddit Ads, Google Analytics 4, Search Console, YouTube or Business Profile, optionally split by level or dimension. |
 | `google_ads_account_audit` | google_ads_read | Wants a quick Google Ads hygiene check that finds wasteful keywords and keywords with a low Quality Score. |
 | `google_ads_budget_pacing_alerts` | google_ads_read | Asks whether Google Ads campaigns will overspend or underspend their budget this month. |
@@ -65,6 +65,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `google_ads_create_display_campaign` | google_ads_create | Wants a new Google Display Network campaign, for example remarketing to site visitors; it is created paused. |
 | `google_ads_create_lead_form` | google_ads_create | Wants a Google Ads lead form that collects contact details inside the ad, optionally attached to a campaign or ad group and optionally sending each lead to the user's own webhook. |
 | `google_ads_create_lookalike_audience` | google_ads_create | Wants a Google Ads lookalike audience built from existing seed lists. |
+| `google_ads_create_pmax_asset_group` | google_ads_create | Wants to add a new asset group to an existing Google Ads Performance Max campaign, for example when duplicating a campaign into another language or country. |
 | `google_ads_create_pmax_campaign` | google_ads_create | Wants a new Google Ads Performance Max campaign with its budget, asset group and assets; it is created paused. |
 | `google_ads_create_responsive_display_ad` | google_ads_create | Wants a responsive display ad in a Google Ads display ad group. |
 | `google_ads_create_responsive_search_ad` | google_ads_create | Wants a new responsive search ad (headlines and descriptions) in a Google Ads ad group. |
@@ -97,6 +98,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `google_ads_manage_experiment` | google_ads_edit | Wants to create a Google Ads campaign experiment, change its treatment's landing page or ad text, schedule it, or read its status and results. |
 | `google_ads_manage_keywords` | google_ads_edit | Wants to pause, enable, remove or re-bid existing Google Ads keywords, or give a keyword its own landing page; removing an ad group's negative keyword also works here (action=remove). |
 | `google_ads_manage_pmax_audience_signal` | google_ads_edit | Wants to add or remove an audience signal, such as a customer list, on a Google Ads Performance Max asset group. |
+| `google_ads_manage_pmax_search_themes` | google_ads_edit | Wants to add or remove search themes on a Google Ads Performance Max asset group. |
 | `google_ads_manage_portfolio_bid_strategy` | google_ads_edit | Wants to create, update, list or assign shared portfolio bid strategies in Google Ads. |
 | `google_ads_manage_radius_targeting` | google_ads_edit | Wants to add or remove radius targeting around an address or coordinates on a Google Ads campaign. |
 | `google_ads_manage_recommendation_auto_apply` | google_ads_edit | Wants to see or turn off the recommendation types Google Ads applies automatically. |
@@ -111,6 +113,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `google_ads_set_business_name` | google_ads_edit | Wants to correct the business name shown in a Google Ads campaign's ads. |
 | `google_ads_set_call_reporting` | google_ads_edit | Wants to turn Google Ads account-level call reporting on or off so that calls from ads can be tracked. |
 | `google_ads_set_campaign_budget` | google_ads_edit | Wants to change a Google Ads campaign's daily budget. Budget increases are capped at +50% per change and +100% within 24 hours. |
+| `google_ads_set_campaign_conversion_goal` | google_ads_edit | Wants a Google Ads campaign to optimise for a custom conversion goal, or to return it to the account's default goals. |
 | `google_ads_set_campaign_targeting` | google_ads_edit | Wants to set the locations and languages a Google Ads campaign targets. |
 | `google_ads_set_conversion_settings` | google_ads_edit | Wants to change a Google Ads conversion action's value, counting or lookback window. |
 | `google_ads_set_shopping_listing_groups` | google_ads_edit | Wants to see or change which Merchant Center products an existing Google Shopping ad group or Performance Max asset group advertises, or their Shopping product group bids. |

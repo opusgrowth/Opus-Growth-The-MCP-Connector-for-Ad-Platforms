@@ -40,7 +40,7 @@ lists, checks or changes the default of connected accounts.
 
 ## Building
 
-1. `create_chatgpt_ads_campaign` (paused unless `activate=true`; activating starts spending).
+1. `create_chatgpt_ads_campaign` (always created paused; `chatgpt_ads_status` turns it on after the user's review).
 2. `create_chatgpt_ads_ad_group` with `max_bid` and context hints. A bid can never exceed the
    campaign's daily budget.
 3. `create_chatgpt_ads_ad`: a chat card needs an image (`image_url`, uploaded for you). Creating

@@ -50,8 +50,8 @@ Create campaign → ad group or ad set → ads, each one approved by the user (p
 where the operation has `confirm`). Write ad copy
 in the customers' language, with the offer, a reason to choose this business and a clear action.
 For Google Search add extensions; for Meta and TikTok prepare 2-3 creatives, not one.
-Campaigns are created paused (LinkedIn as draft). On Apple Ads, Snapchat and Reddit, new ad
-groups and ads are paused unless a status is given; leave it out.
+Campaigns, ad groups/ad sets and ads are always created paused (LinkedIn as draft, TikTok
+disabled); a status sent at creation is ignored.
 
 ## 5. Read back, then launch on request
 

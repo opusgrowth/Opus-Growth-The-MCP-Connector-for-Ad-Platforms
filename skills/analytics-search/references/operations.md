@@ -49,4 +49,4 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 
 | Operation | Tool | Use it when |
 |---|---|---|
-| `gsc_request_indexing` | search_console_edit | Wants Google to crawl new or updated pages now. |
+| `gsc_request_indexing` | search_console_edit | Wants Google to know about new or updated pages (sitemap resubmission; Indexing API only for job posting and livestream pages). |

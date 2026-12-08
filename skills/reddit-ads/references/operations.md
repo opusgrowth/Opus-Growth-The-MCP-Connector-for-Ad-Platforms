@@ -32,9 +32,9 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 
 | Operation | Tool | Use it when |
 |---|---|---|
-| `create_reddit_ad` | reddit_ads_create | Wants a new Reddit ad from a post in an ad group; it is created paused unless the user asks to launch it. |
-| `create_reddit_ad_group` | reddit_ads_create | Wants a new ad group in a Reddit campaign; it is created paused unless the user asks to launch it. |
-| `create_reddit_campaign` | reddit_ads_create | Wants a new Reddit campaign; it is created paused unless the user asks to launch it. |
+| `create_reddit_ad` | reddit_ads_create | Wants a new Reddit ad from a post in an ad group; it is always created paused and turned on later with update_reddit_status. |
+| `create_reddit_ad_group` | reddit_ads_create | Wants a new ad group in a Reddit campaign; it is always created paused and turned on later with update_reddit_status. |
+| `create_reddit_campaign` | reddit_ads_create | Wants a new Reddit campaign; it is always created paused and turned on later with update_reddit_status. |
 | `create_reddit_custom_audience` | reddit_ads_create | Wants a new Reddit custom audience: a customer list, pixel retargeting or engagement retargeting. |
 | `create_reddit_pixel` | reddit_ads_create | Wants a new Reddit pixel in a business for one or more ad accounts. |
 | `create_reddit_saved_audience` | reddit_ads_create | Wants to save a reusable Reddit targeting set for ad groups. |

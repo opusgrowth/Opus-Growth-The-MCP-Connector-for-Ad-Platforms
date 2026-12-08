@@ -26,8 +26,8 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 
 | Operation | Tool | Use it when |
 |---|---|---|
-| `create_linkedin_campaign` | linkedin_ads_create | Wants a new LinkedIn campaign (an ad set in Campaign Manager) with targeting and budget; it is created as a draft unless the user asks to launch it. |
-| `create_linkedin_campaign_group` | linkedin_ads_create | Wants a new LinkedIn campaign group (called Campaign in Campaign Manager); it is created as a draft unless the user asks to launch it. |
+| `create_linkedin_campaign` | linkedin_ads_create | Wants a new LinkedIn campaign (an ad set in Campaign Manager) with targeting and budget; it is always created as a draft and turned on later with update_linkedin_campaign. |
+| `create_linkedin_campaign_group` | linkedin_ads_create | Wants a new LinkedIn campaign group (called Campaign in Campaign Manager); it is always created as a draft and turned on later with update_linkedin_campaign_group. |
 | `create_linkedin_conversion` | linkedin_ads_create | Wants a new LinkedIn website conversion rule, based on a page URL or an Insight Tag event. |
 | `create_linkedin_insight_tag` | linkedin_ads_create | Wants the LinkedIn Insight Tag for an ad account to track website conversions; if the account already has one, the existing tag and its code are returned. |
 | `create_linkedin_post_ad` | linkedin_ads_create | Wants to sponsor a LinkedIn Company Page post or dark post as an ad. |

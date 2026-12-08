@@ -44,7 +44,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `add_apple_negative_keywords` | apple_ads_create | Wants to block search terms with negative keywords in an Apple Ads campaign or ad group. |
 | `create_apple_ad` | apple_ads_create | Wants to place an Apple Ads creative in an ad group as a new ad. |
 | `create_apple_ad_account` | apple_ads_create | Wants a new Apple Ads ad account in the connected organization. |
-| `create_apple_ad_group` | apple_ads_create | Wants a new ad group in an Apple Ads campaign; it is created paused unless asked. |
+| `create_apple_ad_group` | apple_ads_create | Wants a new ad group in an Apple Ads campaign; it is always created paused. |
 | `create_apple_budget_order` | apple_ads_create | Wants a new Apple Ads budget order on a Line of Credit organization. |
 | `create_apple_campaign` | apple_ads_create | Wants a new Apple Ads campaign for an App Store app or an Apple Maps brand; it is created paused. |
 | `create_apple_creative` | apple_ads_create | Wants a new Apple Ads creative from a product page or Apple Maps assets. |

@@ -10,6 +10,8 @@ Language: write in the user's language. If they have not written anything yet, u
 1. Call Opus Growth's connection status tool (`get_connection_status`). Do not describe the tool or the product.
    - If Opus Growth's tools are not available in this conversation, Opus Growth is added but not connected yet. Follow the `connect` skill when you have it; otherwise tell the user in one sentence to connect Opus Growth in this app's connector settings and sign in, then wait.
 
+   - If the result has `access` set to `locked`, the account's access is closed (the free trial ended or a payment is due). Tell the user what `message` says, in their language, with the link it names, if any, and stop: skip steps 2 and 3, do not send them to connect anything and do not call other tools. Their connections are kept.
+
    - If the result has `card_note`, follow it over steps 2 and 3: the user already sees a card with a connect button for each service and ready-made first requests, so do not repeat links, steps or the requests.
 
 2. No `first_result` in the result (nothing is connected yet, or only Tag Manager, YouTube or Business Profile):

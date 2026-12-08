@@ -188,6 +188,9 @@ or old captured clicks).
 | `update_conversion_action` | Update Conversion Action (primary/secondary) | write |
 | `update_pmax_asset_group` | Update PMax Asset Group | write |
 | `manage_pmax_audience_signal` | Add/Remove PMax Audience Signal | write |
+| `create_pmax_asset_group` | Create PMax Asset Group | write |
+| `manage_pmax_search_themes` | Add/Remove PMax Search Themes | write |
+| `set_campaign_conversion_goal` | Set Campaign Conversion Goal | write |
 | `update_pmax_assets` | Update PMax Assets | write |
 | `update_rsa` | Update Responsive Search Ad | write |
 | `upload_conversion_adjustments` | Adjust Conversions (refund/restate) | write |
@@ -580,7 +583,7 @@ or old captured clicks).
 | `gsc_performance` | Organic Search Performance | read |
 | `gsc_sitemaps` | Sitemaps | read |
 | `gsc_submit_sitemap` | Submit Sitemap | write |
-| `gsc_request_indexing` | Request Indexing | write |
+| `gsc_request_indexing` | Notify Google of Updated Pages | write |
 | `gsc_delete_sitemap` | Delete Sitemap | write |
 | `gsc_url_inspect` | URL Index Inspection | read |
 | `gsc_inspect_urls` | Batch URL Index Inspection | read |

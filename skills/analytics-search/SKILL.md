@@ -1,6 +1,6 @@
 ---
 name: analytics-search
-description: Google Analytics 4 and Google Search Console with Opus Growth - traffic and key events by channel, source and landing page, organic queries and pages, index status and crawl requests, sitemaps, and how paid and organic fit together. Use for website traffic, SEO performance in Search Console or indexing problems.
+description: Google Analytics 4 and Google Search Console with Opus Growth - traffic and key events by channel, source and landing page, organic queries and pages, index status, sitemaps, and how paid and organic fit together. Use for website traffic, SEO performance in Search Console or indexing problems.
 ---
 
 # Analytics and Search Console
@@ -54,7 +54,8 @@ and get the user's approval before calling them.
   impressions and low CTR.
 - Index status: `gsc_url_inspect` (one URL), `gsc_inspect_urls` (several). Not indexed is usually
   a quality, duplicate or canonical issue, not a submission issue.
-- `gsc_request_indexing` asks Google to recrawl (the connected Google account must be an owner of
+- `gsc_request_indexing` tells Google about new or updated pages; it is not Search Console's
+  "Request indexing" button, which has no API (the connected Google account must be an owner of
   the property). Google's Indexing API is only for pages with JobPosting or livestream
   (BroadcastEvent) structured data, and Google may revoke access when it is used for other pages
   (https://developers.google.com/search/apis/indexing-api/v3/quickstart). For any other page, the

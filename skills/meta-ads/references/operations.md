@@ -38,8 +38,8 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 |---|---|---|
 | `copy_meta_entity` | meta_ads_create | Wants a paused copy of a Meta campaign, ad set or ad. |
 | `create_meta_ab_test` | meta_ads_create | Wants a Meta A/B split test that compares two existing campaigns. |
-| `create_meta_adset` | meta_ads_create | Wants a new Meta ad set with targeting, placements, budget, schedule and optimization; it is created paused unless the user asks to launch it. |
-| `create_meta_campaign` | meta_ads_create | Wants a new Meta campaign with its objective, budget and special ad category, including a catalog sales campaign for dynamic product ads; it is created paused unless the user asks to launch it. |
+| `create_meta_adset` | meta_ads_create | Wants a new Meta ad set with targeting, placements, budget, schedule and optimization; it is always created paused and is turned on later with update_meta_adset. |
+| `create_meta_campaign` | meta_ads_create | Wants a new Meta campaign with its objective, budget and special ad category, including a catalog sales campaign for dynamic product ads; it is always created paused and is turned on later with update_meta_campaign. |
 | `create_meta_carousel_ad` | meta_ads_create | Wants a Meta carousel ad with 2 to 10 cards. |
 | `create_meta_custom_conversion` | meta_ads_create | Wants a Meta custom conversion on a pixel, based on a URL rule or an event. |
 | `create_meta_dynamic_ad` | meta_ads_create | Wants a Meta dynamic product ad that pulls products from a catalog. |
@@ -79,6 +79,6 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `update_meta_ad` | meta_ads_edit | Wants to pause, resume, archive or rename one Meta ad. |
 | `update_meta_ad_creative` | meta_ads_edit | Wants to replace an existing Meta ad's creative while keeping the ad, its learning and its history. |
 | `update_meta_adset` | meta_ads_edit | Wants to change a Meta ad set's status, budget, bid, optimization, placements or targeting. Budget increases are capped at +50% per change and +100% within 24 hours. |
-| `update_meta_campaign` | meta_ads_edit | Wants to pause, resume, archive, rename or change the budget of a Meta campaign. Budget increases are capped at +50% per change and +100% within 24 hours. |
+| `update_meta_campaign` | meta_ads_edit | Wants to pause, resume, archive, rename, change the budget or change the bid strategy of a Meta campaign (a campaign-budget campaign keeps its bid strategy on the campaign). Budget increases are capped at +50% per change and +100% within 24 hours. |
 | `update_meta_custom_conversion` | meta_ads_edit | Wants to rename a Meta custom conversion or set its description or default value. |
 | `update_meta_instagram_post_ad` | meta_ads_edit | Wants to add or change the pre-filled WhatsApp or Messenger message, button or Advantage+ settings of an existing Instagram post ad. |

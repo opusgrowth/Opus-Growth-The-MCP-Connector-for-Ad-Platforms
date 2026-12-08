@@ -27,7 +27,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 |---|---|---|
 | `add_snapchat_audience_users` | snapchat_ads_create | Wants to add people to a Snapchat customer list. |
 | `create_snapchat_ad` | snapchat_ads_create | Wants a new Snapchat ad from an existing creative in an ad squad. |
-| `create_snapchat_ad_squad` | snapchat_ads_create | Wants a new Snapchat ad squad (ad set) in a campaign; it is created paused unless asked. |
+| `create_snapchat_ad_squad` | snapchat_ads_create | Wants a new Snapchat ad squad (ad set) in a campaign; it is always created paused. |
 | `create_snapchat_audience` | snapchat_ads_create | Wants a new Snapchat audience segment. |
 | `create_snapchat_campaign` | snapchat_ads_create | Wants a new Snapchat campaign; it is created paused. |
 | `create_snapchat_creative` | snapchat_ads_create | Wants a new Snapchat creative from uploaded media. |

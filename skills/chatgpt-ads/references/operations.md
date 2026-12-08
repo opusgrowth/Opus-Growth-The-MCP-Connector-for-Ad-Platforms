@@ -20,7 +20,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 |---|---|---|
 | `create_chatgpt_ads_ad` | chatgpt_ads_create | Wants a new ChatGPT Ads ad (chat card) in an ad group. |
 | `create_chatgpt_ads_ad_group` | chatgpt_ads_create | Wants a new ChatGPT Ads ad group with its maximum bid and context hints. |
-| `create_chatgpt_ads_campaign` | chatgpt_ads_create | Wants a new ChatGPT Ads campaign; it is created paused unless the user asks to launch it. |
+| `create_chatgpt_ads_campaign` | chatgpt_ads_create | Wants a new ChatGPT Ads campaign; it is always created paused and turned on later with chatgpt_ads_status. |
 | `create_chatgpt_ads_event_setting` | chatgpt_ads_create | Wants a ChatGPT Ads conversion event setting. |
 
 ## Change, pause or delete: preview first (confirm=false), apply after the user approves (confirm=true)

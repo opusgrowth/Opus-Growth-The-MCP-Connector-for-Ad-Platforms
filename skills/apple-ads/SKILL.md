@@ -67,7 +67,7 @@ approves it (confirm=true). Read before you write.
   `update_apple_negative_keywords` changes their status (ENABLED or PAUSED) and
   `remove_apple_negative_keywords` removes them.
 - `create_apple_campaign` always creates a PAUSED campaign; `create_apple_ad_group` and
-  `create_apple_ad` create PAUSED items unless status="ENABLED". `create_apple_ad` is not for
+  `create_apple_ad` always create PAUSED items. `create_apple_ad` is not for
   search results campaigns.
 - `update_apple_campaign` (dates, targeting, bid strategy), `update_apple_ad_group`,
   `update_apple_ad`, and the matching `delete_apple_*` operations change or remove the rest.

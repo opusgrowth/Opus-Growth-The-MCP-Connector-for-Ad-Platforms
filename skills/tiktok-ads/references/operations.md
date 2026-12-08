@@ -42,7 +42,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_tiktok_ad` | tiktok_ads_create | Wants a new ad in a TikTok ad group, from an uploaded video, images or an organic post (Spark Ads). |
 | `create_tiktok_adgroup` | tiktok_ads_create | Wants a new TikTok ad group with targeting, budget and optimization; it is created disabled (paused). |
 | `create_tiktok_auto_message` | tiktok_ads_create | Wants a TikTok welcome-chat (automated message) template for messaging ads. |
-| `create_tiktok_campaign` | tiktok_ads_create | Wants a new TikTok campaign with its objective and budget; nothing spends until an ad group and an ad are enabled. |
+| `create_tiktok_campaign` | tiktok_ads_create | Wants a new TikTok campaign with its objective and budget; it is created disabled, and nothing spends until the campaign, an ad group and an ad are enabled. |
 | `create_tiktok_customer_file_audience` | tiktok_ads_create | Wants a TikTok custom audience from a customer list. |
 | `create_tiktok_lookalike_audience` | tiktok_ads_create | Wants a TikTok lookalike audience from a source custom audience. |
 | `create_tiktok_pixel` | tiktok_ads_create | Wants a new TikTok pixel for conversion tracking. |
