@@ -3,6 +3,8 @@
 Product milestones for Opus Growth, the MCP connector for ad platforms.
 
 ## 2026-12
+- **Claude plugin 2.0.19:** the plugin is listed in Claude's plugin directory as **OG Ads Manager**; the
+  connector, its install name (`opus-growth`) and the company name Opus Growth are unchanged.
 - **Claude plugin 2.0.18:** the plugin connects to `https://mcp.opus-growth.com/mcp/claude-code`, the directory
   connector's server without the steps that take a password, code or key for another service (website contact-form
   mailbox setup, Business Profile verification codes and the ChatGPT Ads API key, which is entered in the Opus Growth
