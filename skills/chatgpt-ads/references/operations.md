@@ -28,7 +28,6 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | Operation | Tool | Use it when |
 |---|---|---|
 | `chatgpt_ads_status` | chatgpt_ads_edit | Wants to change the status of a ChatGPT Ads campaign, ad group or ad, for example to pause or activate it. |
-| `connect_chatgpt_ads` | chatgpt_ads_edit | Wants to connect a ChatGPT Ads account with its Ads API key. The preview only checks which ad account the key belongs to; saving replaces a key already stored for that account. |
 | `manage_chatgpt_ads_accounts` | chatgpt_ads_edit | Wants to list, re-check, disconnect or change the default connected ChatGPT Ads account. |
 | `manage_chatgpt_ads_spend_limit` | chatgpt_ads_edit | Wants to create, change or remove a ChatGPT Ads account spending limit. |
 | `update_chatgpt_ads_ad` | chatgpt_ads_edit | Wants to change a ChatGPT Ads ad's copy, destination or image. |

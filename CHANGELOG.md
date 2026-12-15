@@ -3,9 +3,10 @@
 Product milestones for Opus Growth, the MCP connector for ad platforms.
 
 ## 2026-12
-- **Claude plugin 2.0.17:** the plugin connects to `https://mcp.opus-growth.com/mcp/claude-code`, the directory
-  connector's server without the two steps that take a password or code for another service (website contact-form
-  mailbox setup and Business Profile verification codes). No tool asks for a third-party password or code.
+- **Claude plugin 2.0.18:** the plugin connects to `https://mcp.opus-growth.com/mcp/claude-code`, the directory
+  connector's server without the steps that take a password, code or key for another service (website contact-form
+  mailbox setup, Business Profile verification codes and the ChatGPT Ads API key, which is entered in the Opus Growth
+  panel). No tool of the plugin's connection asks for a third-party password, code or key.
 - **Claude connector directory:** Opus Growth is listed in Claude's connector directory
   (https://claude.ai/directory/connectors/opus-growth). The README adds it to Claude from there; Grok and other MCP apps
   use `https://mcp.opus-growth.com/mcp`.

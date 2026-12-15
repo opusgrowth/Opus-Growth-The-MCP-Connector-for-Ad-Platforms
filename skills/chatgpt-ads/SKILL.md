@@ -1,6 +1,6 @@
 ---
 name: chatgpt-ads
-description: ChatGPT Ads (OpenAI Ads) with Opus Growth - connecting an ad account with its API key, campaigns, ad groups, context hints, bids, chat card ads, spend limits, conversion pixels and events, insights and delivery diagnosis. Use for any ChatGPT Ads or OpenAI Ads question or change. Covers who sees ChatGPT ads, how matching works without keywords, and why an ad gets no impressions.
+description: ChatGPT Ads (OpenAI Ads) with Opus Growth - connecting an ad account, campaigns, ad groups, context hints, bids, chat card ads, spend limits, conversion pixels and events, insights and delivery diagnosis. Use for any ChatGPT Ads or OpenAI Ads question or change. Covers who sees ChatGPT ads, how matching works without keywords, and why an ad gets no impressions.
 ---
 
 # ChatGPT Ads
@@ -12,9 +12,10 @@ are in the account currency.
 
 ## Connecting
 
-`connect_chatgpt_ads` takes the account's Ads API key from OpenAI Ads Manager > Settings > Ads API
-key. Each key belongs to one ad account; connect one key per account. Tell the user the key goes to
-Opus Growth, which stores it encrypted and sends it only to OpenAI's Ads API. `manage_chatgpt_ads_accounts`
+A ChatGPT Ads account connects with its Ads API key from OpenAI Ads Manager > Settings > Ads API
+key, which the user enters in the Opus Growth panel (Connections); never ask for the key in the chat.
+Each key belongs to one ad account. Opus Growth stores it encrypted and sends it only to OpenAI's Ads
+API. `manage_chatgpt_ads_accounts`
 lists, checks or changes the default of connected accounts.
 
 ## How ChatGPT ads are matched and shown

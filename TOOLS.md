@@ -11,8 +11,9 @@ asks for your approval before calling them. `SEO credits` marks tools that spend
 or old captured clicks).
 
 The Claude plugin in this repository connects to `https://mcp.opus-growth.com/mcp/claude-code`, which offers
-these tools except the two that take a password or code for another service: `configure_site_smtp` (website
-contact-form mailbox) and `gbp_complete_verification` (Business Profile verification code).
+these tools except the three that take a password, code or key for another service: `configure_site_smtp` (website
+contact-form mailbox), `gbp_complete_verification` (Business Profile verification code) and `connect_chatgpt_ads`
+(ChatGPT Ads API key, entered in the Opus Growth panel instead).
 
 ## Google Ads + account & website operations
 

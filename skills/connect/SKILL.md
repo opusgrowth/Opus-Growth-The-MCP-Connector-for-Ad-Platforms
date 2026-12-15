@@ -38,7 +38,8 @@ right account"), then wait. A platform's account listing operation (for example
 The person picks which ad accounts the AI may use; an account they did not pick returns
 `account_not_authorized` and can be added with `select_ad_account`.
 
-ChatGPT Ads connects with an API key from OpenAI Ads Manager (`connect_chatgpt_ads`). Apple Ads,
+ChatGPT Ads connects with an API key from OpenAI Ads Manager, which the user enters in the Opus
+Growth panel (Connections). Apple Ads,
 Snapchat Ads and Reddit Ads connect with `connect_apple_ads`, `connect_snapchat_ads` and
 `connect_reddit_ads`. Google Analytics, Search Console, Tag Manager, Business Profile, YouTube and
 Merchant Center connect with `connect_ga4`, `connect_search_console`, `connect_tag_manager`,
