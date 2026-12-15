@@ -35,7 +35,6 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 
 | Operation | Tool | Use it when |
 |---|---|---|
-| `gbp_complete_verification` | business_profile_edit | Has a Google Business Profile verification code and wants to submit it. |
 | `gbp_create_post` | business_profile_edit | Wants to publish an update post on their Google Business Profile. |
 | `gbp_delete_post` | business_profile_edit | Wants to permanently delete a Google Business Profile post. |
 | `gbp_manage_services` | business_profile_edit | Wants to read or change the services list on a Google Business Profile. |

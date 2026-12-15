@@ -57,7 +57,7 @@ The AI reads your reports, finds waste, and even builds campaigns, but **campaig
 
 **In Grok:** add `https://mcp.opus-growth.com/mcp` as a custom connector (*grok.com/connectors → New Connector → Custom*), then sign in with Google.
 
-**As a Claude plugin:** this repository is also a Claude plugin (`.claude-plugin/plugin.json`). It contains one skill (`skills/opus-growth`) and one remote MCP server, `https://mcp.opus-growth.com/mcp/claude` (`.mcp.json`), the same server as the Opus Growth connector in Claude's directory. The plugin runs no local code, hooks or scripts. Requests go only to that server, after the user signs in to Opus Growth with OAuth, and the server calls the official APIs of the ad and analytics accounts the user connects.
+**As a Claude plugin:** this repository is also a Claude plugin (`.claude-plugin/plugin.json`). It contains the skills in `skills/` (one per platform and task) and one remote MCP server, `https://mcp.opus-growth.com/mcp/claude-code` (`.mcp.json`): the same server and account as the Opus Growth connector in Claude's directory, without the two steps that need a password or code for another service (the website contact-form mailbox setup and Business Profile verification codes). The plugin runs no local code, hooks or scripts. Requests go only to that server, after the user signs in to Opus Growth with OAuth, and the server calls the official APIs of the ad and analytics accounts the user connects.
 
 **As a Cursor plugin:** this repository is a Cursor plugin (`.cursor-plugin/plugin.json`). It adds the connector and a skill that explains how to read reports and apply changes safely.
 
@@ -191,7 +191,7 @@ Manage multiple client accounts (Google MCC and Meta ad accounts) from one AI ch
 
 ## Is it safe to connect my ad account?
 
-- 🔒 **Preview + confirmation** for campaign, budget, bid and targeting changes; media uploads, report links and website, WordPress and Search Console actions run without a preview step
+- 🔒 **Preview + confirmation** for campaign, budget, bid and targeting changes; media uploads, report links and website, WordPress and Search Console actions run without a preview step (in Claude, through the plugin or the directory connector, they also show a preview first)
 - 🔒 **In Claude** (the Claude plugin and the Claude directory connector), every change to an ad account, a website or public content shows a preview first and applies only after you confirm
 - 📉 **Budget guardrails**: increases on existing budgets are capped per change and within 24 hours
 - 🧾 **Audit log** of ad account changes made through Opus Growth
@@ -206,7 +206,7 @@ Opus Growth runs on our own servers (opus-growth.com, with the connector at mcp.
 - **Sign-in tokens** for Google (Google Ads, Analytics, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube), Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat and Reddit. You sign in on each platform's own page and the platform issues the token to Opus Growth, so we never see that password.
 - **ChatGPT Ads API key.** OpenAI Ads has no sign-in for other apps, so you create a key in OpenAI Ads Manager > Settings > Ads API and give it to Opus Growth (`connect_chatgpt_ads`). We check it against your ad account before saving it and send it only to OpenAI's Ads API. You can replace or remove it at any time.
 - **WordPress connector token.** The Opus Growth Connector plugin on your WordPress site provides it, and we use it only to reach that site.
-- **Email app password for a website contact form** (AI Server). To send your site's form messages through your own Gmail or Yandex account, the relay needs that account's app password, not your normal password. You can type it on a secure Opus Growth page instead of in the chat. We use it only to send through that provider's mail server to the address you choose.
+- **Email app password for a website contact form** (AI Server). To send your site's form messages through your own Gmail or Yandex account, the relay needs that account's app password, not your normal password. You can type it on a secure Opus Growth page instead of in the chat. We use it only to send through that provider's mail server to the address you choose. The Claude plugin's connection does not offer this setup: it is done through the Opus Growth connector in ChatGPT, Claude.ai or Grok. Business Profile verification codes are entered in Google Business Profile itself.
 
 ## Works with ChatGPT, Claude, Grok &amp; any MCP-compatible app
 

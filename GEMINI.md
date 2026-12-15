@@ -18,7 +18,7 @@ connection it is either its own tool, or it runs through its platform tool: `<pl
 with `operation="google_ads_search_terms_report"` and `params={...}`. Platforms: google_ads,
 meta_ads, tiktok_ads, linkedin_ads, microsoft_ads, apple_ads, snapchat_ads, reddit_ads, chatgpt_ads,
 google_analytics, search_console, youtube, business_profile, tag_manager, merchant_center,
-wordpress, ai_server, seo, reports, opus_growth.
+whatsapp, wordpress, ai_server, seo, reports, opus_growth.
 Use whichever form the tool list shows; the operation and its arguments are the same. Where
 `operation_help` exists, it returns an operation's full parameter schema; in ChatGPT the schema is
 already inside the platform tool. `get_connection_status`, `account_snapshot`, `get_report` and
@@ -106,8 +106,8 @@ exists). There are two kinds:
   call again with `confirm=true` only after the user clearly agrees to that specific change.
 - **Without `confirm` of its own.** On a connection that runs such an operation directly, the call
   applies at once: there is no preview, and `confirm=false` is refused rather than treated as a dry
-  run. Claude's directory connector (`https://mcp.opus-growth.com/mcp/claude`, also used by the Claude
-  plugin) adds a required `confirm` to these operations: there a call without it, or with
+  run. Claude's directory connector (`https://mcp.opus-growth.com/mcp/claude`) and the Claude
+  plugin (`https://mcp.opus-growth.com/mcp/claude-code`) add a required `confirm` to these operations: there a call without it, or with
   `confirm=false`, returns a preview (`preview: true`, `applied: false`) and changes nothing, and
   `confirm=true` applies it. `operation_help` shows which form this connection uses: a required
   `confirm` in the schema means preview first. Examples: most WordPress edits
@@ -187,5 +187,6 @@ Read the area file before working in that area: it has the platform rules and th
 - **snapchat-ads** (skills/snapchat-ads/SKILL.md; operations: skills/snapchat-ads/references/operations.md): Snapchat Ads with Opus Growth - ad accounts, campaigns, ad squads and ads with delivery and review status, performance reports with breakdowns and attribution windows, creatives and media, audiences and customer lists, the Snap Pixel, targeting lookup, reach and bid estimates, and creating, pausing, editing and budgeting campaigns, ad squads and ads. Use for any Snapchat Ads question or change.
 - **tag-manager** (skills/tag-manager/SKILL.md; operations: skills/tag-manager/references/operations.md): Google Tag Manager with Opus Growth - accounts, containers, workspaces, tags, triggers, variables, built-in variables, previewing pending changes, publishing, version history, rollback and user permissions. Use when installing or fixing tracking tags (Google Ads, GA4, Meta, TikTok, LinkedIn and others) through Tag Manager. Covers working in a workspace, publishing only on approval and rolling back safely.
 - **tiktok-ads** (skills/tiktok-ads/SKILL.md; operations: skills/tiktok-ads/references/operations.md): TikTok Ads with Opus Growth - campaigns, ad groups, ads, Spark ads from existing posts, video and image uploads, identities, pixels and events, lead forms, direct message and WhatsApp ads, Smart+, audiences, search negatives and reporting. Use for any TikTok Ads Manager question or change. Covers the objectives TikTok retires on 1 January 2027, identity and cover-image requirements, and fields TikTok silently ignores.
+- **whatsapp-business** (skills/whatsapp-business/SKILL.md; operations: skills/whatsapp-business/references/operations.md): WhatsApp Business with Opus Growth - connected numbers with quality and messaging limits, customer chats and the 24-hour reply window, reading messages and opening photos, replying with text, media, location, reactions or buttons, sending approved templates, creating, editing and deleting message templates, the business profile, and messaging, cost and template analytics. Use for any WhatsApp question or message.
 - **wordpress** (skills/wordpress/SKILL.md; operations: skills/wordpress/references/operations.md): WordPress sites with Opus Growth (Opus Growth Connector plugin) - posts and pages, Elementor and other page builders, menus, media, SEO plugin fields, translations, plugins, theme files, tracking codes, caching and speed, backups, Contact Form 7 and WooCommerce. Use for any change or question about a connected WordPress site. Covers backing up first, drafts by default, cache purging after edits and the changes that can break a live site.
 - **youtube** (skills/youtube/SKILL.md; operations: skills/youtube/references/operations.md): YouTube with Opus Growth - the connected YouTube channels, channel performance for the last N days (views, watch time, average view duration and percentage, subscribers gained and lost, likes, comments, shares), the most-watched videos and the traffic sources viewers use to find the videos. It reads only and changes nothing on the channel. Use for any question about the user's own YouTube channel or video performance.

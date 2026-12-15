@@ -10,6 +10,10 @@ asks for your approval before calling them. `SEO credits` marks tools that spend
 `side effect` marks reads that also create or delete something (a report, a report job, a stored snapshot,
 or old captured clicks).
 
+The Claude plugin in this repository connects to `https://mcp.opus-growth.com/mcp/claude-code`, which offers
+these tools except the two that take a password or code for another service: `configure_site_smtp` (website
+contact-form mailbox) and `gbp_complete_verification` (Business Profile verification code).
+
 ## Google Ads + account & website operations
 
 | Tool | What it does | Type |
@@ -512,6 +516,26 @@ or old captured clicks).
 | `update_snapchat_campaign_status` | Update Snapchat Campaign Status | write |
 | `update_snapchat_creative` | Update Snapchat Creative | write |
 | `upload_snapchat_media` | Upload Snapchat Media | write |
+
+## WhatsApp Business
+
+| Tool | What it does | Type |
+|---|---|---|
+| `connect_whatsapp` | Connect WhatsApp Business | write |
+| `create_whatsapp_template` | Create WhatsApp Template | write |
+| `delete_whatsapp_template` | Delete WhatsApp Template | destroy |
+| `get_whatsapp_analytics` | WhatsApp Analytics | read |
+| `get_whatsapp_business_profile` | WhatsApp Business Profile | read |
+| `get_whatsapp_media` | WhatsApp Media | read |
+| `get_whatsapp_messages` | WhatsApp Messages | read |
+| `list_whatsapp_conversations` | WhatsApp Conversations | read |
+| `list_whatsapp_numbers` | WhatsApp Numbers | read |
+| `list_whatsapp_templates` | WhatsApp Templates | read |
+| `mark_whatsapp_read` | Mark WhatsApp Messages Read | write |
+| `send_whatsapp_message` | Send WhatsApp Message | write |
+| `send_whatsapp_template` | Send WhatsApp Template | write |
+| `update_whatsapp_business_profile` | Update WhatsApp Business Profile | write |
+| `update_whatsapp_template` | Update WhatsApp Template | write |
 
 ## Reddit Ads
 

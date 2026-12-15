@@ -45,7 +45,6 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 
 | Operation | Tool | Use it when |
 |---|---|---|
-| `hosting_configure_site_smtp` | ai_server_edit | Wants to set up the email relay that sends their hosted website's contact-form messages, or to see its current setup. Called with only the server it changes nothing; called with mail credentials it saves them at once (there is no preview step) and, unless send_test=false, sends one test email. |
 | `hosting_create_trial_site` | ai_server_edit | Wants a temporary free trial website on an isolated hosting server. |
 | `hosting_deploy_site_zip` | ai_server_edit | Wants to publish a whole website from a .zip file to their hosting server. |
 | `site_db_backup` | ai_server_edit | Wants a backup of their hosted website's database. |

@@ -54,7 +54,8 @@ Google allows at most 10 edits per minute per profile (not raisable) and 300 req
 ## Verification
 
 `gbp_verification_options` shows the methods Google offers for that listing,
-`gbp_start_verification` starts one, `gbp_complete_verification` enters the code. A listing that
+`gbp_start_verification` starts one; the user enters the code Google sends in Google Business
+Profile itself (never ask for it in the chat). A listing that
 is not verified cannot be fully edited and does not show its edits publicly.
 
 ## Ads connection

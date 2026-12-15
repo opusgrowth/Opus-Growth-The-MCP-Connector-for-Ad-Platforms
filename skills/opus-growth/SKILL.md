@@ -21,7 +21,7 @@ connection it is either its own tool, or it runs through its platform tool: `<pl
 with `operation="google_ads_search_terms_report"` and `params={...}`. Platforms: google_ads,
 meta_ads, tiktok_ads, linkedin_ads, microsoft_ads, apple_ads, snapchat_ads, reddit_ads, chatgpt_ads,
 google_analytics, search_console, youtube, business_profile, tag_manager, merchant_center,
-wordpress, ai_server, seo, reports, opus_growth.
+whatsapp, wordpress, ai_server, seo, reports, opus_growth.
 Use whichever form the tool list shows; the operation and its arguments are the same. Where
 `operation_help` exists, it returns an operation's full parameter schema; in ChatGPT the schema is
 already inside the platform tool. `get_connection_status`, `account_snapshot`, `get_report` and
@@ -109,8 +109,8 @@ exists). There are two kinds:
   call again with `confirm=true` only after the user clearly agrees to that specific change.
 - **Without `confirm` of its own.** On a connection that runs such an operation directly, the call
   applies at once: there is no preview, and `confirm=false` is refused rather than treated as a dry
-  run. Claude's directory connector (`https://mcp.opus-growth.com/mcp/claude`, also used by the Claude
-  plugin) adds a required `confirm` to these operations: there a call without it, or with
+  run. Claude's directory connector (`https://mcp.opus-growth.com/mcp/claude`) and the Claude
+  plugin (`https://mcp.opus-growth.com/mcp/claude-code`) add a required `confirm` to these operations: there a call without it, or with
   `confirm=false`, returns a preview (`preview: true`, `applied: false`) and changes nothing, and
   `confirm=true` applies it. `operation_help` shows which form this connection uses: a required
   `confirm` in the schema means preview first. Examples: most WordPress edits

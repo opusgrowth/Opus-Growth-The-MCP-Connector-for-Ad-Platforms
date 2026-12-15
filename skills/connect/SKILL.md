@@ -43,6 +43,8 @@ Snapchat Ads and Reddit Ads connect with `connect_apple_ads`, `connect_snapchat_
 `connect_reddit_ads`. Google Analytics, Search Console, Tag Manager, Business Profile, YouTube and
 Merchant Center connect with `connect_ga4`, `connect_search_console`, `connect_tag_manager`,
 `connect_business_profile`, `connect_youtube` and `connect_merchant_center`. WordPress sites connect through the Opus Growth Connector plugin from the
-Opus Growth panel.
+Opus Growth panel. WhatsApp Business connects separately from Meta Ads with `connect_whatsapp`: the link opens
+Meta's WhatsApp signup window, where the person picks their business and a number (a new one, or the number they
+use in the WhatsApp Business app), then chooses which numbers the AI may use.
 
 After the first account is connected, continue with the `setup` skill for a first result.
