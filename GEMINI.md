@@ -106,8 +106,8 @@ exists). There are two kinds:
   call again with `confirm=true` only after the user clearly agrees to that specific change.
 - **Without `confirm` of its own.** On a connection that runs such an operation directly, the call
   applies at once: there is no preview, and `confirm=false` is refused rather than treated as a dry
-  run. Claude's directory connector (`https://mcp.opus-growth.com/mcp/claude`) and the Claude
-  plugin (`https://mcp.opus-growth.com/mcp/claude-code`) add a required `confirm` to these operations: there a call without it, or with
+  run. Claude's directory connector and the Claude plugin
+  (`https://mcp.opus-growth.com/mcp/claude`) add a required `confirm` to these operations: there a call without it, or with
   `confirm=false`, returns a preview (`preview: true`, `applied: false`) and changes nothing, and
   `confirm=true` applies it. `operation_help` shows which form this connection uses: a required
   `confirm` in the schema means preview first. Examples: most WordPress edits

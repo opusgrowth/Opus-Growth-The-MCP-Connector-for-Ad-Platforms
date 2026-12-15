@@ -10,8 +10,9 @@ asks for your approval before calling them. `SEO credits` marks tools that spend
 `side effect` marks reads that also create or delete something (a report, a report job, a stored snapshot,
 or old captured clicks).
 
-The Claude plugin in this repository connects to `https://mcp.opus-growth.com/mcp/claude-code`, which offers
-these tools except the three that take a password, code or key for another service: `configure_site_smtp` (website
+Claude's directory connector and the Claude plugin in this repository connect to `https://mcp.opus-growth.com/mcp/claude`, which offers
+these tools except the ones Claude's directory does not list (generic executors such as shell and SQL, the tool
+gateway, subscription checkout and a few others) and the three that take a password, code or key for another service: `configure_site_smtp` (website
 contact-form mailbox), `gbp_complete_verification` (Business Profile verification code) and `connect_chatgpt_ads`
 (ChatGPT Ads API key, entered in the Opus Growth panel instead).
 

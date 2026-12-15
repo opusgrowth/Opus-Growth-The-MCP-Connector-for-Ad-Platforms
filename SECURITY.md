@@ -10,7 +10,7 @@ customers, so we hold ourselves to a high bar.
   credential you give us is stored encrypted and used only with its own service: the ChatGPT Ads
   API key (sent only to OpenAI's Ads API), the WordPress connector token, and for an AI Server
   website contact form the Gmail or Yandex app password (used only to send through that
-  provider's mail server; the Claude plugin's connection does not offer that setup). The README lists them under
+  provider's mail server; Claude's directory connector and the Claude plugin do not offer that setup). The README lists them under
   "Credentials Opus Growth receives". You
   can revoke access at any time.
 - **Encrypted at rest.** Access and refresh tokens, API keys, plugin tokens and app passwords are stored encrypted.
