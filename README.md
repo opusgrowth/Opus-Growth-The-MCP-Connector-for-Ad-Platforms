@@ -31,6 +31,8 @@ The same connection also runs Meta, Microsoft, TikTok, LinkedIn, ChatGPT, Apple,
 ---
 
 ## What is Opus Growth?
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-opusgrowth-opus-growth-the-mcp-connector-for-ad-platforms-0cd64f90/badge.svg)](https://www.tensorblock.co/mcp/servers/github-opusgrowth-opus-growth-the-mcp-connector-for-ad-platforms-0cd64f90)
+
 
 **Opus Growth is a hosted [Google Ads MCP](https://opus-growth.com/google-ads-mcp/) server.** Google's official server runs on your own machine, and its write support covers only assets, video uploads and labels. Opus Growth runs on our side, needs no developer token, and previews campaign, budget, bid and targeting changes before they apply. The same [MCP](https://modelcontextprotocol.io) connection also manages Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus Search Console, GA4, Tag Manager, Business Profile, Merchant Center, YouTube and WordPress, from ChatGPT, Claude, Grok and other AI apps. Connect once, then manage everything in plain language:
 
