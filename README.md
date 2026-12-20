@@ -162,7 +162,7 @@ Because it's one connector, you can research the keywords, build the landing pag
 | :-- | :-- | :-- | :-- |
 | **Free trial** | **$0 for 7 days** | Anyone who wants to try first | Unlimited usage for 7 days · one ad account per platform · every ad tool, live changes included · preview and approval on campaign, budget, bid and targeting changes · email support |
 | **Pro** | **$49 / month** | One business running its own ads | Unlimited usage · one ad account per platform · Data Studio (Looker Studio) reports under your own brand · priority support from a person |
-| **Agency** | **$99 / month** | Agencies and freelancers managing several clients | Unlimited usage · every client account through your manager account (MCC) · 1,000 SEO/GEO credits every month · a dedicated account manager and priority support |
+| **Agency** | **$99 / month** | Agencies and freelancers managing several clients | Unlimited usage · every client account through your manager account (MCC) · 1,000 SEO/GEO credits every month · priority support |
 | **All-in-One** | **$149 / month** | Running ads, websites and SEO/GEO on one subscription | Everything in Agency · an AI Server with 30 GB for your websites · 15,000 SEO/GEO credits every month · one WordPress site managed from the chat |
 
 About the trial and usage: the free trial lasts 7 days and can be used once per person and per ad account. When it ends, tools and the panel are locked until you choose a plan; nothing is charged automatically. Usage is unlimited on the trial, Pro, Agency and All-in-One. 1,000 SEO/GEO credits are about 25 keyword research runs or 5 full SEO/GEO analyses; 15,000 are about 375 keyword research runs. Unused SEO/GEO credits do not carry over to the next month.
