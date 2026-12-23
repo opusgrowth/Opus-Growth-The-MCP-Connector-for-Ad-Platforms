@@ -102,6 +102,7 @@ No code. No Google Cloud project. No developer token.
 | **[Apple Ads](https://opus-growth.com/apple-ads-mcp/)** | ✅ Live |
 | **[Snapchat Ads](https://opus-growth.com/snapchat-ads-mcp/)** | ✅ Live |
 | **[Reddit Ads](https://opus-growth.com/reddit-ads-mcp/)** | ✅ Live |
+| **[Pinterest Ads](https://opus-growth.com/pinterest-ads-mcp/)** | ✅ Live |
 
 Connected Google data sources (live): **Search Console** · **Analytics (GA4)** · **Tag Manager** · **YouTube** · **Business Profile** · **Merchant Center**.
 <!-- AUTO-PLATFORMS:end -->
@@ -143,7 +144,7 @@ Campaign, budget, bid and targeting changes are previewed and apply only when co
 - **Budget reallocation**, shift budget to your best-converting campaigns
 
 <!-- AUTO-SUMMARY:start -->
-Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads and Reddit Ads, plus the Google data sources: every connected surface in one connector. Ad account changes are previewed and need your approval.
+Google Ads, Meta Ads, Microsoft Advertising, TikTok Ads, LinkedIn Ads, ChatGPT Ads, Apple Ads, Snapchat Ads, Reddit Ads and Pinterest Ads, plus the Google data sources: every connected surface in one connector. Ad account changes are previewed and need your approval.
 <!-- AUTO-SUMMARY:end -->
 
 ## Beyond ads, websites and SEO, in the same chat
@@ -206,7 +207,7 @@ Opus Growth runs on our own servers (opus-growth.com, with the connector at mcp.
 - **Sign-in tokens** for Google (Google Ads, Analytics, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube), Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat and Reddit. You sign in on each platform's own page and the platform issues the token to Opus Growth, so we never see that password.
 - **ChatGPT Ads API key.** OpenAI Ads has no sign-in for other apps, so you create a key in OpenAI Ads Manager > Settings > Ads API and enter it in the Opus Growth panel (Connections). We check it against your ad account before saving it and send it only to OpenAI's Ads API. You can replace or remove it at any time.
 - **WordPress connector token.** The Opus Growth Connector plugin on your WordPress site provides it, and we use it only to reach that site.
-- **Email app password for a website contact form** (AI Server). To send your site's form messages through your own Gmail or Yandex account, the relay needs that account's app password, not your normal password. You can type it on a secure Opus Growth page instead of in the chat. We use it only to send through that provider's mail server to the address you choose. Claude's directory connector and the Claude plugin do not offer this setup: it is done through Opus Growth in ChatGPT or Grok. Business Profile verification codes are entered in Google Business Profile itself.
+- **Email app password for a website contact form** (AI Server). To send your site's form messages through your own Gmail or Yandex account, the relay needs that account's app password, not your normal password. You can type it on a secure Opus Growth page instead of in the chat. We use it only to send through that provider's mail server to the address you choose. ChatGPT, Claude's directory connector and the Claude plugin do not offer this setup: Opus Growth support does it. Business Profile verification codes are entered in Google Business Profile itself.
 
 ## Works with ChatGPT, Claude, Grok &amp; any MCP-compatible app
 

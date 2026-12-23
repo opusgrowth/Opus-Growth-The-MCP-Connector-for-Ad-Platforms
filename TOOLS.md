@@ -14,7 +14,7 @@ Claude's directory connector and the Claude plugin in this repository connect to
 these tools except the ones Claude's directory does not list (generic executors such as shell and SQL, the tool
 gateway, subscription checkout and a few others) and the three that take a password, code or key for another service: `configure_site_smtp` (website
 contact-form mailbox), `gbp_complete_verification` (Business Profile verification code) and `connect_chatgpt_ads`
-(ChatGPT Ads API key, entered in the Opus Growth panel instead).
+(ChatGPT Ads API key, entered in the Opus Growth panel instead). ChatGPT does not list these three either.
 
 ## Google Ads + account & website operations
 
@@ -66,6 +66,7 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `download_meta_leads` | Download Meta Lead Answers | read |
 | `list_custom_conversion_goals` | Read Custom Conversion Goals | read |
 | `update_custom_conversion_goal` | Update Custom Conversion Goal | write |
+| `create_custom_conversion_goal` | Create Custom Conversion Goal | write |
 | `set_call_reporting` | Call Reporting Settings | write |
 | `get_pmax_assets` | PMax Assets | read |
 | `get_shared_negative_list` | Shared Negative List | read |
@@ -85,7 +86,7 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `list_assets` | Asset Library | read |
 | `list_audiences` | List Audiences | read |
 | `list_entities` | List Entities | read |
-| `list_experiments` | Experiments (list / end) | write |
+| `list_experiments` | List Experiments | read |
 | `manage_experiment` | Create & Run Experiment | write |
 | `create_display_campaign` | Create Display Campaign | write |
 | `create_shopping_campaign` | Create Shopping Campaign | write |
@@ -174,7 +175,7 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `chatgpt_ads_insights` | ChatGPT Ads Insights | read |
 | `chatgpt_ads_details` | ChatGPT Ads Object Details | read |
 | `extension_asset_performance` | Extension Asset Performance | read |
-| `gbp_list_photos` | GBP List Photos | write |
+| `gbp_list_photos` | GBP List Photos | read |
 | `geo_target_search` | Geo Target Search | read |
 | `get_meta_ad_creative` | Read Meta Ad Creative | read |
 | `select_google_resource` | Switch Selected Google Resource | write |
@@ -221,6 +222,9 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `create_microsoft_remarketing_list` | Microsoft Remarketing Audience | write |
 | `create_microsoft_responsive_search_ad` | Create Microsoft RSA | write |
 | `create_microsoft_uet_tag` | Create Microsoft UET Tag | write |
+| `list_microsoft_labels` | Microsoft Ads Labels | read |
+| `create_microsoft_label` | Create Microsoft Ads Label | write |
+| `apply_microsoft_labels` | Apply or Remove Microsoft Ads Labels | write |
 | `delete_microsoft_audience` | Delete Microsoft Audience | destroy |
 | `delete_microsoft_campaign` | Delete Microsoft Campaign | destroy |
 | `list_microsoft_accounts` | Microsoft Ad Accounts | read |
@@ -419,6 +423,7 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `apple_api_reference` | Apple Ads API Reference | read |
 | `apple_change_history` | Apple Change History | read |
 | `apple_impression_share` | Apple Impression Share | read |
+| `apple_low_volume_search_terms` | Apple Low Volume Search Terms | read |
 | `apple_performance_report` | Apple Performance Report | read |
 | `apple_search_term_popularity` | Apple Search Term Popularity | read |
 | `apple_suggestions` | Apple Suggestions | read |
@@ -488,6 +493,7 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `create_snapchat_audience` | Create Snapchat Audience | write |
 | `create_snapchat_campaign` | Create Snapchat Campaign | write |
 | `create_snapchat_creative` | Create Snapchat Creative | write |
+| `create_snapchat_report_job` | Start Snapchat Report Job | read · side effect |
 | `delete_snapchat_ad` | Delete Snapchat Ad | destroy |
 | `delete_snapchat_ad_squad` | Delete Snapchat Ad Squad | destroy |
 | `delete_snapchat_audience` | Delete Snapchat Audience | destroy |
@@ -507,7 +513,7 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `remove_snapchat_audience_users` | Remove Snapchat Audience Users | destroy |
 | `search_snapchat_targeting` | Search Snapchat Targeting | read |
 | `snapchat_api_reference` | Snapchat Ads API Reference | read |
-| `snapchat_performance_report` | Snapchat Performance Report | read · side effect |
+| `snapchat_performance_report` | Snapchat Performance Report | read |
 | `update_snapchat_ad` | Update Snapchat Ad | write |
 | `update_snapchat_ad_squad` | Update Snapchat Ad Squad | write |
 | `update_snapchat_ad_squad_budget` | Update Snapchat Ad Squad Budget | write |
@@ -598,6 +604,83 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `update_reddit_status` | Reddit Status Change | write |
 | `upload_reddit_creative_assets` | Upload Reddit Creative Assets | write |
 | `upsert_reddit_products` | Upsert Reddit Products | write |
+
+## Pinterest Ads
+
+| Tool | What it does | Type |
+|---|---|---|
+| `connect_pinterest_ads` | Connect Pinterest Ads | write |
+| `pinterest_ab_test_create` | Create Pinterest A/B Test | write |
+| `pinterest_ab_test_update` | Update Pinterest A/B Test | write |
+| `pinterest_ab_tests_list` | Pinterest A/B Tests | read |
+| `pinterest_account_create` | Create Pinterest Ad Account | write |
+| `pinterest_account_info` | Pinterest Ad Account Details | read |
+| `pinterest_accounts_list` | Pinterest Ad Accounts | read |
+| `pinterest_ad_create` | Create Pinterest Ad | write |
+| `pinterest_ad_group_create` | Create Pinterest Ad Group | write |
+| `pinterest_ad_group_update` | Update Pinterest Ad Group | write |
+| `pinterest_ad_groups_list` | Pinterest Ad Groups | read |
+| `pinterest_ad_preview_create` | Create Pinterest Ad Preview | write |
+| `pinterest_ad_settings_list` | Pinterest Ad Settings | read |
+| `pinterest_ad_settings_update` | Update Pinterest Ad Settings | write |
+| `pinterest_ad_update` | Update Pinterest Ad | write |
+| `pinterest_ads_list` | Pinterest Ads | read |
+| `pinterest_api_reference` | Pinterest API Reference | read |
+| `pinterest_audience_create` | Create Pinterest Audience | write |
+| `pinterest_audience_update` | Update Pinterest Audience | write |
+| `pinterest_audiences_list` | Pinterest Audiences | read |
+| `pinterest_billing_list` | Pinterest Billing | read |
+| `pinterest_board_create` | Create Pinterest Board | write |
+| `pinterest_board_update` | Update Pinterest Board | write |
+| `pinterest_boards_list` | Pinterest Boards | read |
+| `pinterest_budget_update` | Update Pinterest Budget | write |
+| `pinterest_bulk_update` | Bulk Update Pinterest Campaigns | write |
+| `pinterest_business_access_create` | Create Pinterest Business Access | write |
+| `pinterest_business_access_list` | Pinterest Business Access | read |
+| `pinterest_business_access_remove` | Remove Pinterest Business Access | destroy |
+| `pinterest_business_access_update` | Update Pinterest Business Access | write |
+| `pinterest_business_report` | Pinterest Business Report | read |
+| `pinterest_campaign_create` | Create Pinterest Campaign | write |
+| `pinterest_campaign_update` | Update Pinterest Campaign | write |
+| `pinterest_campaigns_list` | Pinterest Campaigns | read |
+| `pinterest_catalog_create` | Create Pinterest Catalog | write |
+| `pinterest_catalog_update` | Update Pinterest Catalog | write |
+| `pinterest_catalogs_list` | Pinterest Catalogs | read |
+| `pinterest_conversion_create` | Create Pinterest Conversion | write |
+| `pinterest_conversion_events_send` | Send Pinterest Conversion Events | write |
+| `pinterest_conversion_update` | Update Pinterest Conversion | write |
+| `pinterest_conversions_list` | Pinterest Conversions | read |
+| `pinterest_delete` | Delete Pinterest Item | destroy |
+| `pinterest_estimate` | Pinterest Delivery Estimate | read |
+| `pinterest_leads_list` | Pinterest Leads | read |
+| `pinterest_media_library_create` | Create Pinterest Media Library | write |
+| `pinterest_media_library_update` | Update Pinterest Media Library | write |
+| `pinterest_media_list` | Pinterest Media | read |
+| `pinterest_media_upload` | Upload Pinterest Media | write |
+| `pinterest_notification_send` | Send Pinterest Notification | write |
+| `pinterest_pin_update` | Update Pinterest Pin | write |
+| `pinterest_pins_list` | Pinterest Pins | read |
+| `pinterest_product_group_ad_create` | Create Pinterest Product Group Ad | write |
+| `pinterest_product_group_ad_update` | Update Pinterest Product Group Ad | write |
+| `pinterest_product_group_ads_list` | Pinterest Product Group Ads | read |
+| `pinterest_profile_info` | Pinterest Profile | read |
+| `pinterest_profile_update` | Update Pinterest Profile | write |
+| `pinterest_promotion_create` | Create Pinterest Promotion | write |
+| `pinterest_promotion_update` | Update Pinterest Promotion | write |
+| `pinterest_promotions_list` | Pinterest Promotions | read |
+| `pinterest_report` | Pinterest Ads Report | read |
+| `pinterest_report_options` | Pinterest Report Options | read |
+| `pinterest_report_request` | Request Pinterest Report | read |
+| `pinterest_report_result` | Pinterest Report Result | read |
+| `pinterest_schedule_create` | Create Pinterest Schedule | write |
+| `pinterest_schedule_update` | Update Pinterest Schedule | write |
+| `pinterest_schedules_list` | Pinterest Schedules | read |
+| `pinterest_status_update` | Update Pinterest Status | write |
+| `pinterest_targeting_create` | Create Pinterest Targeting | write |
+| `pinterest_targeting_list` | Pinterest Targeting | read |
+| `pinterest_targeting_report` | Pinterest Targeting Report | read |
+| `pinterest_targeting_update` | Update Pinterest Targeting | write |
+| `pinterest_trends` | Pinterest Trends | read |
 
 ## Google Search Console + SEO
 
@@ -697,6 +780,7 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 |---|---|---|
 | `connect_business_profile` | Connect Business Profile | write |
 | `gbp_create_post` | Create Business Post | write |
+| `gbp_delete_photo` | Delete Business Profile Photo | destroy |
 | `gbp_delete_post` | Delete Business Profile Post | destroy |
 | `gbp_update_post` | Edit Business Post | write |
 | `gbp_list_posts` | GBP Posts | read |
@@ -753,6 +837,7 @@ contact-form mailbox), `gbp_complete_verification` (Business Profile verificatio
 | `connect_google_ads` | Connect Google Ads | write |
 | `fetch` | Get Account Details | read |
 | `get_billing_status` | Billing Status | read |
+| `opus_action_history` | Opus Action History | read |
 | `list_accounts` | Google Ads Accounts | read |
 | `report_issue` | Report Issue | write |
 | `issue_status` | Check Reported Issue Status | read |
