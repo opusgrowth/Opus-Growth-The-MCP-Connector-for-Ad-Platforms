@@ -30,6 +30,9 @@ approves it (confirm=true). Read before you write.
 - `apple_impression_share` gives share of impressions and rank per search term and country for
   apps (DAILY up to 30 days, or WEEKLY_SUN_SAT up to 4 weeks starting on a Sunday).
 - `apple_search_term_popularity` shows how popular App Store search terms are per week or month.
+- `apple_low_volume_search_terms` lists the search terms of a whole app per country and week with
+  spend, impressions, taps and installs, including terms the searchterms level hides for privacy.
+  At most 28 days per call, up to 65 weeks back.
 
 ## Campaigns, ad groups, keywords and ads
 

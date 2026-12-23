@@ -1,14 +1,14 @@
 ---
 name: launch
-description: Plan and build a new ad campaign with Opus Growth on Google Ads, Meta, TikTok, LinkedIn, Microsoft, Apple Ads, Snapchat, Reddit or ChatGPT Ads - choosing the platform and campaign type, budget, locations, landing page, tracking, structure, ads and extensions - created paused, read back and launched only on request. Use when the user wants to start advertising, create a campaign or copy a working setup to another platform.
+description: Plan and build a new ad campaign with Opus Growth on Google Ads, Meta, TikTok, LinkedIn, Microsoft, Apple Ads, Snapchat, Reddit, Pinterest or ChatGPT Ads - choosing the platform and campaign type, budget, locations, landing page, tracking, structure, ads and extensions - created paused, read back and launched only on request. Use when the user wants to start advertising, create a campaign or copy a working setup to another platform.
 ---
 
 # Launching a campaign
 
 Follow the `opus-growth` skill, and for each platform's rules its own skill: the `google-ads`
 skill, the `meta-ads` skill, the `tiktok-ads` skill, the `linkedin-ads` skill, the
-`microsoft-ads` skill, the `apple-ads` skill, the `snapchat-ads` skill, the `reddit-ads` skill or
-the `chatgpt-ads` skill.
+`microsoft-ads` skill, the `apple-ads` skill, the `snapchat-ads` skill, the `reddit-ads` skill,
+the `pinterest-ads` skill or the `chatgpt-ads` skill.
 
 ## 1. Ask only what is missing (one short message)
 
@@ -32,6 +32,8 @@ campaigns (`account_snapshot`), conversion setup (`measurement` skill).
   → Google Shopping or Performance Max.
 - Interest communities and discussions around the product → Reddit; a young, mobile audience →
   Snapchat as well as TikTok.
+- People collect ideas before buying (home, fashion, food, weddings, gifts) → Pinterest, when the
+  account already has Pins or a product catalog to advertise.
 - People ask ChatGPT about this kind of product → ChatGPT Ads, in the countries where it runs.
 - Budget too small to split: one platform, one campaign. A budget spread across many campaigns
   and ad sets never leaves learning.

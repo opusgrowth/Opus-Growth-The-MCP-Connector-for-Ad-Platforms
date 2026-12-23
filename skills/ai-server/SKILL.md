@@ -56,7 +56,7 @@ something (`site_redirects`, `site_dns_records`, `site_restore`, `site_db_restor
 ## Forms and email
 
 Contact form messages: `site_form_submissions`. The email relay that delivers them needs the sending
-mailbox's app password, so the user sets it up through Opus Growth in ChatGPT or Grok; never ask the user for a
+mailbox's app password, so the user sets it up through Opus Growth support; never ask the user for a
 mail password in the chat. Form data
 is personal data: show only what the user asks for.
 

@@ -19,8 +19,6 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | Operation | Tool | Use it when |
 |---|---|---|
 | `create_whatsapp_template` | whatsapp_create | Wants a new WhatsApp message template (marketing, utility or authentication) submitted for Meta's approval. |
-| `send_whatsapp_message` | whatsapp_create | Wants to reply to a customer on WhatsApp within 24 hours of the customer's last message (text, photo, document, location, reaction or reply buttons). |
-| `send_whatsapp_template` | whatsapp_create | Wants to send an approved WhatsApp template, to start a conversation or write to a customer after the 24-hour window. |
 
 ## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
 
@@ -34,5 +32,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 |---|---|---|
 | `delete_whatsapp_template` | whatsapp_edit | Wants to delete a WhatsApp message template. |
 | `mark_whatsapp_read` | whatsapp_edit | Wants a customer's WhatsApp messages marked as read. |
+| `send_whatsapp_message` | whatsapp_edit | Wants to reply to a customer on WhatsApp within 24 hours of the customer's last message (text, photo, document, location, reaction or reply buttons). |
+| `send_whatsapp_template` | whatsapp_edit | Wants to send an approved WhatsApp template, to start a conversation or write to a customer after the 24-hour window. |
 | `update_whatsapp_business_profile` | whatsapp_edit | Wants to change their WhatsApp Business profile (about, address, description, email, websites, industry). |
 | `update_whatsapp_template` | whatsapp_edit | Wants to edit an existing WhatsApp template's text, header, footer or buttons. |

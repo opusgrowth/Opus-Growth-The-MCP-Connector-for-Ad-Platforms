@@ -30,7 +30,7 @@ customers, so we hold ourselves to a high bar.
 ## Reporting a vulnerability
 
 If you believe you've found a security issue, please email
-**security@opus-growth.com** (or support@opus-growth.com). Include steps to reproduce
+**support@opus-growth.com**. Include steps to reproduce
 and any relevant details. Please do **not** open a public issue for security reports.
 
 We aim to acknowledge reports within **48 hours** and to keep you updated through

@@ -19,7 +19,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | Operation | Tool | Use it when |
 |---|---|---|
 | `create_chatgpt_ads_ad` | chatgpt_ads_create | Wants a new ChatGPT Ads ad (chat card) in an ad group. |
-| `create_chatgpt_ads_ad_group` | chatgpt_ads_create | Wants a new ChatGPT Ads ad group with its maximum bid and context hints. |
+| `create_chatgpt_ads_ad_group` | chatgpt_ads_create | Wants a new ChatGPT Ads ad group with its bid strategy (Target CPC, Target CPA, fixed bid or Maximize Results) and context hints. |
 | `create_chatgpt_ads_campaign` | chatgpt_ads_create | Wants a new ChatGPT Ads campaign; it is always created paused and turned on later with chatgpt_ads_status. |
 | `create_chatgpt_ads_event_setting` | chatgpt_ads_create | Wants a ChatGPT Ads conversion event setting. |
 
@@ -31,5 +31,5 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `manage_chatgpt_ads_accounts` | chatgpt_ads_edit | Wants to list, re-check, disconnect or change the default connected ChatGPT Ads account. |
 | `manage_chatgpt_ads_spend_limit` | chatgpt_ads_edit | Wants to create, change or remove a ChatGPT Ads account spending limit. |
 | `update_chatgpt_ads_ad` | chatgpt_ads_edit | Wants to change a ChatGPT Ads ad's copy, destination or image. |
-| `update_chatgpt_ads_ad_group` | chatgpt_ads_edit | Wants to change a ChatGPT Ads ad group's name, bid, bid strategy or context hints. |
+| `update_chatgpt_ads_ad_group` | chatgpt_ads_edit | Wants to change a ChatGPT Ads ad group's name, bid strategy, Target CPC/CPA, bid or context hints. |
 | `update_chatgpt_ads_campaign` | chatgpt_ads_edit | Wants to change a ChatGPT Ads campaign's name, budget, locations, platforms, schedule or conversion settings. Budget increases are capped at +50% per change and +100% within 24 hours. |

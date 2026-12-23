@@ -39,7 +39,6 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_reddit_pixel` | reddit_ads_create | Wants a new Reddit pixel in a business for one or more ad accounts. |
 | `create_reddit_saved_audience` | reddit_ads_create | Wants to save a reusable Reddit targeting set for ad groups. |
 | `create_reddit_split_test` | reddit_ads_create | Wants a new Reddit split test; it is created as a draft. |
-| `send_reddit_conversion_events` | reddit_ads_create | Wants to send conversion events to Reddit's Conversions API for a pixel. |
 | `upload_reddit_creative_assets` | reddit_ads_create | Wants to add images, videos, headlines or calls to action to a Reddit profile's asset library. |
 
 ## Add or run: may apply at once, without a preview (describe it and get the user's approval first; if a preview comes back, call again with confirm=true)
@@ -60,6 +59,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `delete_reddit_custom_audience` | reddit_ads_edit | Explicitly wants a Reddit custom audience deleted. |
 | `delete_reddit_entity` | reddit_ads_edit | Explicitly wants a Reddit campaign, ad group or ad deleted. |
 | `delete_reddit_products` | reddit_ads_edit | Explicitly wants products removed from a Reddit catalog. |
+| `send_reddit_conversion_events` | reddit_ads_edit | Wants to send conversion events to Reddit's Conversions API for a pixel. |
 | `update_reddit_ad` | reddit_ads_edit | Wants to change a Reddit ad's name, post, click URL, trackers or preview. |
 | `update_reddit_ad_account` | reddit_ads_edit | Wants to rename a Reddit ad account or change its attribution windows, excluded communities or excluded keywords. |
 | `update_reddit_ad_group` | reddit_ads_edit | Wants to change a Reddit ad group's name, targeting, bid, budget, pixel or schedule. |

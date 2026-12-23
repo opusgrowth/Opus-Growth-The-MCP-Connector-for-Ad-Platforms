@@ -226,8 +226,10 @@ comparable; say so when a compared period crosses one.
 - 1-30 September 2026: campaigns using campaign-level broad match or automatically created assets
   were moved to AI Max with search term matching on
   (https://developers.google.com/ads/blog/posts/2026/08/migrate-campaign-level-broad-match-and).
-- 30 September 2026: language targeting removed from Search and AI Max for Search campaigns
-  (https://developers.google.com/ads/blog/posts/2026/08/google-ads-language-targeting-changes).
+- Language targeting is being removed from Search and AI Max for Search campaigns. Google's sources
+  disagree on the day: "late September 2026"
+  (https://developers.google.com/ads/blog/posts/2026/08/google-ads-language-targeting-changes) and
+  4 January 2027 (https://developers.google.com/google-ads/api/docs/deprecations).
 - February 2027 (announced): Dynamic Search Ads campaigns are migrated to AI Max automatically
   (https://developers.google.com/ads/blog/posts/2026/06/dynamic-search-ads-dsa-automigration).
 

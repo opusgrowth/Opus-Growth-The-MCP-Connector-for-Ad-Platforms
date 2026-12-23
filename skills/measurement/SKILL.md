@@ -1,6 +1,6 @@
 ---
 name: measurement
-description: Conversion tracking with Opus Growth - auditing and fixing Google Ads conversion actions, Google Analytics 4 key events and the Ads link, Google Tag Manager tags and publishing, Meta pixel and Conversions API, TikTok pixel and events, LinkedIn Insight Tag conversions, Microsoft UET goals, Snap Pixel, Reddit pixel and Conversions API, ChatGPT Ads pixels, offline CRM conversions and click-fraud checks. Use when conversions look wrong, are missing, or tracking needs to be set up.
+description: Conversion tracking with Opus Growth - auditing and fixing Google Ads conversion actions, Google Analytics 4 key events and the Ads link, Google Tag Manager tags and publishing, Meta pixel and Conversions API, TikTok pixel and events, LinkedIn Insight Tag conversions, Microsoft UET goals, Snap Pixel, Reddit pixel and Conversions API, Pinterest tag, ChatGPT Ads pixels, offline CRM conversions and click-fraud checks. Use when conversions look wrong, are missing, or tracking needs to be set up.
 ---
 
 # Measurement and conversion tracking
@@ -21,6 +21,7 @@ judging performance and before turning on conversion-based bidding.
 | Microsoft | `list_microsoft_uet_tags`, `list_microsoft_conversion_goals` | Tag not installed, so no goals record |
 | Snapchat | `list_snapchat_pixels` (with a pixel_id and include_domain_stats=true: the domains it fired on) | Pixel not on the site; pixels are created in Snapchat Ads Manager |
 | Reddit | `list_reddit_pixels` (last fired, data quality, pixel vs Conversions API per event) | Pixel never fired; events sent only by one of pixel or CAPI |
+| Pinterest | `pinterest_conversions_list` (view tags: last event time; view event_quality: match quality) | Tag not on the site; only page visits recorded, no checkout or lead event |
 | ChatGPT Ads | `chatgpt_ads_conversion_setup` | No standard event for a conversions campaign |
 
 ## Setting up a pixel or tag
@@ -77,7 +78,8 @@ banner.
 ## Server-side events
 
 Meta Conversions API (`send_meta_conversion_event`), TikTok Events API
-(`send_tiktok_conversion_event`) and Reddit Conversions API (`send_reddit_conversion_events`)
+(`send_tiktok_conversion_event`), Reddit Conversions API (`send_reddit_conversion_events`) and
+Pinterest Conversions API (`pinterest_conversion_events_send`)
 send events from the server. When the pixel sends the same event, send the same event id and
 the same event name from both sides; Meta deduplicates only when `event_id` and `event_name`
 both match, within 48 hours. Without that the conversion counts twice.

@@ -23,7 +23,7 @@ what happened, why, and what to do next. It changes nothing.
 Pull them with `get_report` (same arguments for both periods), or the platform's own report for
 detail (`google_ads_performance_report`, `meta_campaign_insights`, `tiktok_campaign_report`,
 `linkedin_campaign_analytics`, `microsoft_performance_report`, `apple_performance_report`,
-`snapchat_performance_report`, `get_reddit_report`, `chatgpt_ads_insights`).
+`snapchat_performance_report`, `get_reddit_report`, `pinterest_report`, `chatgpt_ads_insights`).
 
 Report per platform, in the account currency:
 - spend, conversions (name the conversion type), cost per conversion, conversion value / ROAS when
@@ -39,7 +39,8 @@ If analytics is connected, `marketing_overview` (Google sources) shows the site 
 Check in this order and stop when the cause is found:
 1. **Tracking**: did conversions drop to zero on a day? That is usually a broken tag or a changed
    conversion setting, not performance (`google_ads_conversion_tracking_health`,
-   `list_meta_pixels`, `list_tiktok_pixels`, `list_snapchat_pixels`, `list_reddit_pixels`).
+   `list_meta_pixels`, `list_tiktok_pixels`, `list_snapchat_pixels`, `list_reddit_pixels`,
+   `pinterest_conversions_list`).
 2. **Changes**: what changed in the account around that date
    (`google_ads_get_change_history`, `meta_change_history`, `tiktok_change_history`,
    `microsoft_change_history`, `apple_change_history`, `get_reddit_change_history`).

@@ -40,8 +40,8 @@ The person picks which ad accounts the AI may use; an account they did not pick 
 
 ChatGPT Ads connects with an API key from OpenAI Ads Manager, which the user enters in the Opus
 Growth panel (Connections). Apple Ads,
-Snapchat Ads and Reddit Ads connect with `connect_apple_ads`, `connect_snapchat_ads` and
-`connect_reddit_ads`. Google Analytics, Search Console, Tag Manager, Business Profile, YouTube and
+Snapchat Ads, Reddit Ads and Pinterest Ads connect with `connect_apple_ads`, `connect_snapchat_ads`,
+`connect_reddit_ads` and `connect_pinterest_ads`. Google Analytics, Search Console, Tag Manager, Business Profile, YouTube and
 Merchant Center connect with `connect_ga4`, `connect_search_console`, `connect_tag_manager`,
 `connect_business_profile`, `connect_youtube` and `connect_merchant_center`. WordPress sites connect through the Opus Growth Connector plugin from the
 Opus Growth panel. WhatsApp Business connects separately from Meta Ads with `connect_whatsapp`: the link opens

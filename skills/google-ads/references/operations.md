@@ -6,9 +6,9 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 
 | Operation | Tool | Use it when |
 |---|---|---|
-| `account_snapshot` | own tool | Wants one overview of a single ad account on Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Advertising, ChatGPT Ads, Apple Ads, Snapchat Ads or Reddit Ads: every campaign with its dates, lifetime and recent performance, and account totals. |
+| `account_snapshot` | own tool | Wants one overview of a single ad account on Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Advertising, ChatGPT Ads, Apple Ads, Snapchat Ads, Reddit Ads or Pinterest Ads: every campaign with its dates, lifetime and recent performance, and account totals. |
 | `ad_library_competitor_ads` | google_ads_read | Wants to see the ads a competitor brand or domain runs in the public Google, Meta and LinkedIn ad libraries, or which of them run longest or started recently. |
-| `get_report` | own tool | Wants performance metrics (spend, clicks, impressions, conversions and more) from a connected platform: Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Advertising, ChatGPT Ads, Apple Ads, Snapchat Ads, Reddit Ads, Google Analytics 4, Search Console, YouTube or Business Profile, optionally split by level or dimension. |
+| `get_report` | own tool | Wants performance metrics (spend, clicks, impressions, conversions and more) from a connected platform: Google Ads, Meta Ads, TikTok Ads, LinkedIn Ads, Microsoft Advertising, ChatGPT Ads, Apple Ads, Snapchat Ads, Reddit Ads, Pinterest Ads, Google Analytics 4, Search Console, YouTube or Business Profile, optionally split by level or dimension. |
 | `google_ads_account_audit` | google_ads_read | Wants a quick Google Ads hygiene check that finds wasteful keywords and keywords with a low Quality Score. |
 | `google_ads_budget_pacing_alerts` | google_ads_read | Asks whether Google Ads campaigns will overspend or underspend their budget this month. |
 | `google_ads_conversion_tracking_health` | google_ads_read | Asks whether Google Ads conversion tracking works: paused, removed or silent conversion actions. |
@@ -59,6 +59,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `google_ads_copy_ad_group` | google_ads_create | Wants to duplicate Google Ads ad groups, with their keywords and ads, into the same or another campaign. |
 | `google_ads_create_ad_group` | google_ads_create | Wants to add a new ad group to an existing Google Ads campaign. |
 | `google_ads_create_app_campaign` | google_ads_create | Wants a Google Ads App campaign that promotes a mobile app; it is created paused. |
+| `google_ads_create_custom_conversion_goal` | google_ads_create | Wants to create a new Google Ads custom conversion goal that bundles chosen conversion actions, for example to use it in one campaign only. |
 | `google_ads_create_customer_match_audience` | google_ads_create | Wants an empty Google Ads Customer Match list to fill later with customer emails or phone numbers. |
 | `google_ads_create_demand_gen_ad` | google_ads_create | Wants to add a video or image ad to a Google Ads Demand Gen ad group. |
 | `google_ads_create_demand_gen_campaign` | google_ads_create | Wants a new Google Ads Demand Gen campaign with its daily budget; it is created paused. |
@@ -132,7 +133,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `google_ads_update_sitelink` | google_ads_edit | Wants to edit an existing Google Ads sitelink's text, descriptions or URL. |
 | `google_ads_upload_conversion_adjustments` | google_ads_edit | Wants to retract or restate Google Ads conversions already reported, for example after a refund. |
 | `google_ads_upload_offline_conversions` | google_ads_edit | Wants to send sales or qualified leads from their CRM to Google Ads as offline conversions. |
-| `select_ad_account` | google_ads_edit | Asks to authorize another ad account of an already connected Google Ads, Meta, LinkedIn, TikTok, Microsoft, Apple Ads, Snapchat or Reddit Ads login, typically after a tool returned account_not_authorized. |
+| `select_ad_account` | google_ads_edit | Asks to authorize another ad account of an already connected Google Ads, Meta, LinkedIn, TikTok, Microsoft, Apple Ads, Snapchat, Reddit or Pinterest Ads login, typically after a tool returned account_not_authorized. |
 
 ## Change, pause or delete: may apply at once, without a preview (describe the exact change and get the user's approval first; if a preview comes back, call again with confirm=true)
 

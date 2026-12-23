@@ -38,8 +38,8 @@ for read-only reporting).
   (account level is spend only unless a breakdown is set), report_dimension insights (country,
   region, age, gender, os, lifestyle_category ...; region, dma, make and lifestyle_category carry
   no conversions) and attribution windows. A normal call covers at most 31 days at DAY and 7 at
-  HOUR granularity; `async_report=true` starts a CSV report job for longer ranges (it has no
-  `confirm`, so say you are starting it).
+  HOUR granularity; `create_snapchat_report_job` starts a CSV report job for longer ranges (it has
+  no `confirm`, so say you are starting it).
 - Snapchat updates stats about every 15 minutes and finalizes them 48 hours after the day ends
   (lifetime totals 48-72 hours); say so instead of reading the last two days as a drop.
 - Attribution: Snapchat's default is 28-day swipe and 1-day view; a 28-day view window no

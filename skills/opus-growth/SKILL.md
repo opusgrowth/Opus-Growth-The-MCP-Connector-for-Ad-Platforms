@@ -19,8 +19,8 @@ Every operation has one name, for example `google_ads_search_terms_report`. Depe
 connection it is either its own tool, or it runs through its platform tool: `<platform>_read`
 (only reads), `<platform>_create` (adds) or `<platform>_edit` (changes, pauses or deletes), called
 with `operation="google_ads_search_terms_report"` and `params={...}`. Platforms: google_ads,
-meta_ads, tiktok_ads, linkedin_ads, microsoft_ads, apple_ads, snapchat_ads, reddit_ads, chatgpt_ads,
-google_analytics, search_console, youtube, business_profile, tag_manager, merchant_center,
+meta_ads, tiktok_ads, linkedin_ads, microsoft_ads, apple_ads, snapchat_ads, reddit_ads,
+pinterest_ads, chatgpt_ads, google_analytics, search_console, youtube, business_profile, tag_manager, merchant_center,
 whatsapp, wordpress, ai_server, seo, reports, opus_growth.
 Use whichever form the tool list shows; the operation and its arguments are the same. Where
 `operation_help` exists, it returns an operation's full parameter schema; in ChatGPT the schema is
@@ -32,8 +32,8 @@ already inside the platform tool. `get_connection_status`, `account_snapshot`, `
 1. Not sure what is connected? Call `get_connection_status` (read-only). It lists every
    connected service and the tool that lists its accounts.
 2. Most read tools take `platform` (`google_ads`, `meta`, `tiktok`, `linkedin`, `microsoft`,
-   `chatgpt_ads`, `apple`, `snapchat`, `reddit`). Leave it empty only when one ad platform is
-   connected; the result then says which one it used in `platform_note`. With several connected,
+   `chatgpt_ads`, `apple`, `snapchat`, `reddit`, `pinterest`). Leave it empty only when one ad
+   platform is connected; the result then says which one it used in `platform_note`. With several connected,
    ask which one or cover each.
 3. `account` (or `customer_id` on Google Ads tools) empty means the connected default account.
    Agencies often have many accounts: confirm the account by name before any change.
@@ -61,6 +61,7 @@ accounts comes from skipping one of them.
    recorded nothing in the period), Meta `list_meta_pixels` (last fired), TikTok `list_tiktok_pixels`,
    LinkedIn `list_linkedin_conversions` (attached to the campaign?), Microsoft
    `list_microsoft_uet_tags`, Snapchat `list_snapchat_pixels`, Reddit `list_reddit_pixels`,
+   Pinterest `pinterest_conversions_list`,
    ChatGPT Ads `chatgpt_ads_conversion_setup`, GA4 `ga4_realtime`. If
    nothing has ever been recorded, the finding is "tracking is not set up or not firing", not "the
    campaign does not convert".
@@ -69,7 +70,8 @@ accounts comes from skipping one of them.
    `tiktok_change_history`, `microsoft_change_history`, `apple_change_history`,
    `get_reddit_change_history`) and judge results only from after the
    last significant change. Microsoft can take about an hour to list a change. LinkedIn's API
-   has no change log: use `created_time` and `updated_time` on the campaign and creative rows.
+   has no change log: use `created_time` and `updated_time` on the campaign and creative rows. Pinterest
+   shows its change log in Pinterest Ads Manager.
 5. **Data lag and attribution.** The last 1-3 days are incomplete on every platform. Meta counts
    conversions with each ad set's `attribution_spec`, TikTok with its attribution window; say
    which window the numbers use, so they can be compared with the platform's own screen.
@@ -77,7 +79,7 @@ accounts comes from skipping one of them.
    `review_feedback` and `issues_info` on Meta ads, `rejection_reasons` / `serving_hold_reasons` on
    LinkedIn, `tiktok_ad_review` for the TikTok reason text, editorial status on
    `list_microsoft_ads`, `review_status` in `list_snapchat_ads`, `rejection_reason` in
-   `list_reddit_ads`, `list_apple_rejection_reasons`, `diagnose_chatgpt_ads_delivery`),
+   `list_reddit_ads`, `pinterest_ads_list`, `list_apple_rejection_reasons`, `diagnose_chatgpt_ads_delivery`),
    budget-limited or rank-limited campaigns.
    Competitor ads and keyword gaps (`ad_library_competitor_ads`, `seo_paid_keywords`, `seo_competitor_gap`)
    describe the market. They are not a substitute for this account's own delivery and tracking.
@@ -134,7 +136,7 @@ exists). There are two kinds:
 - Budgets and bids are entered in the account's own currency as normal numbers (50 = 50.00 in the
   account currency), never in cents or micros.
 - Budget safety limits on every ad platform (Google Ads, Meta, TikTok, LinkedIn, Microsoft, Apple
-  Ads, Snapchat, Reddit and ChatGPT Ads): an increase above +50%
+  Ads, Snapchat, Reddit, Pinterest and ChatGPT Ads): an increase above +50%
   in one change is blocked, the total increase within 24 hours is capped at +100%, a cut deeper
   than -80% is blocked (pause instead), and a budget pulled below a small floor (about 5 USD a
   day in the account currency) needs `allow_low_budget=true` where the tool offers it. Explain the

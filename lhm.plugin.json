@@ -3,7 +3,7 @@
   "authorUrl": "https://opus-growth.com",
   "category": "business",
   "cloudEndpoint": "https://mcp.opus-growth.com/mcp",
-  "description": "Report on and manage Google Ads, Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat, Reddit and ChatGPT Ads, plus GA4, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube, WordPress, AI Server websites and SEO. Campaign, budget, bid and targeting changes return a preview first and apply only when confirmed. Media uploads to ad accounts, report links and website, WordPress and Search Console actions run without a preview step.",
+  "description": "Report on and manage Google Ads, Meta, Microsoft Advertising, TikTok, LinkedIn, Apple Ads, Snapchat, Reddit, Pinterest and ChatGPT Ads, plus GA4, Search Console, Tag Manager, Business Profile, Merchant Center, YouTube, WordPress, AI Server websites and SEO. Campaign, budget, bid and targeting changes return a preview first and apply only when confirmed. Media uploads to ad accounts, report links and website, WordPress and Search Console actions run without a preview step.",
   "homepage": "https://opus-growth.com",
   "icon": "https://opus-growth.com/icon-512.png",
   "identifier": "opusgrowth-opus-growth-ads-mcp",
@@ -602,5 +602,5 @@
       }
     }
   ],
-  "version": "2.0.20"
+  "version": "2.0.21"
 }

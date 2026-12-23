@@ -20,6 +20,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `list_snapchat_pixels` | snapchat_ads_read | Wants the Snap Pixel of a Snapchat ad account and its status. |
 | `search_snapchat_targeting` | snapchat_ads_read | Needs Snapchat targeting values such as countries, regions, interests or devices for an ad squad. |
 | `snapchat_api_reference` | snapchat_ads_read | You need Snap's documented attributes, allowed values or limits to build the fields of another Snapchat tool. |
+| `snapchat_performance_report` | snapchat_ads_read | Wants Snapchat performance: spend, impressions, swipes, video views and conversions by account, campaign, ad squad or ad. |
 
 ## Add: preview first (confirm=false), apply after the user approves (confirm=true)
 
@@ -43,7 +44,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 
 | Operation | Tool | Use it when |
 |---|---|---|
-| `snapchat_performance_report` | snapchat_ads_create | Wants Snapchat performance: spend, impressions, swipes, video views and conversions by account, campaign, ad squad or ad. |
+| `create_snapchat_report_job` | snapchat_ads_create | Wants a Snapchat CSV export or a daily or hourly report longer than one normal call covers. |
 
 ## Change, pause or delete: preview first (confirm=false), apply after the user approves (confirm=true)
 

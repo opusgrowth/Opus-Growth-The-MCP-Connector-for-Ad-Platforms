@@ -9,6 +9,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `apple_api_reference` | apple_ads_read | You need Apple's definition of an Apple Ads object or endpoint to build the fields of another Apple Ads tool. |
 | `apple_change_history` | apple_ads_read | Wants who changed which Apple Ads campaign, ad group, keyword or ad, and when. |
 | `apple_impression_share` | apple_ads_read | Wants an app's Apple Ads impression share and rank per search term and country. |
+| `apple_low_volume_search_terms` | apple_ads_read | Wants more of the search terms their App Store ads showed for, including low volume terms, per app, country and week. |
 | `apple_performance_report` | apple_ads_read | Wants Apple Ads performance: impressions, taps, installs, spend and cost per install by campaign, ad group, ad, keyword or search term. |
 | `apple_search_term_popularity` | apple_ads_read | Wants how popular App Store search terms are per week or month. |
 | `apple_suggestions` | apple_ads_read | Wants Apple's keyword ideas, phrases, categories or suggested target CPA for an app or brand. |

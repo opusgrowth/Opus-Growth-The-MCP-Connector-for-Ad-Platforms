@@ -1,6 +1,6 @@
 ---
 name: optimize
-description: Find and fix wasted ad spend with Opus Growth - search terms and keywords that spend without converting, placements and audiences that never convert, budget pacing, and moving budget to what works across Google Ads, Meta, TikTok, LinkedIn, Microsoft, Apple Ads, Snapchat and Reddit. Proposes each change with its evidence and applies it only after the user agrees to that change.
+description: Find and fix wasted ad spend with Opus Growth - search terms and keywords that spend without converting, placements and audiences that never convert, budget pacing, and moving budget to what works across Google Ads, Meta, TikTok, LinkedIn, Microsoft, Apple Ads, Snapchat, Reddit and Pinterest. Proposes each change with its evidence and applies it only after the user agrees to that change.
 ---
 
 # Optimizing spend
@@ -14,6 +14,7 @@ approval, with a preview first where the operation has `confirm`.
    nothing. Run the platform's tracking check (`google_ads_conversion_tracking_health`,
    `list_meta_pixels`, `list_tiktok_pixels`, `list_microsoft_uet_tags`,
    `list_linkedin_conversions`, `list_snapchat_pixels`, `list_reddit_pixels`,
+   `pinterest_conversions_list`,
    `chatgpt_ads_conversion_setup`) and look for a conversion count
    that fell to zero on one day. Pausing a working campaign because of a broken tag is the most
    expensive mistake in this work.
@@ -37,6 +38,7 @@ approval, with a preview first where the operation has `confirm`.
 | Apple Ads | `apple_performance_report` at searchterms or keywords level, `apple_impression_share` |
 | Snapchat | `snapchat_performance_report` with a report_dimension (country, age, gender, os) |
 | Reddit | `get_reddit_report` by community, placement or country breakdown |
+| Pinterest | `pinterest_targeting_report` by keyword, interest, placement, age or country |
 
 Shapes of waste:
 - Spend with no conversions (after the volume check).

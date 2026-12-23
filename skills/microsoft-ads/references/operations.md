@@ -14,6 +14,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `list_microsoft_campaigns` | microsoft_ads_read | Wants the campaigns of a Microsoft Advertising account. |
 | `list_microsoft_conversion_goals` | microsoft_ads_read | Wants the Microsoft Advertising conversion goals, for example to check Microsoft conversion tracking. |
 | `list_microsoft_keywords` | microsoft_ads_read | Wants the keywords of a Microsoft Advertising ad group. |
+| `list_microsoft_labels` | microsoft_ads_read | Wants the labels of a Microsoft Advertising account, or the labels on certain campaigns, ad groups, ads or keywords. |
 | `list_microsoft_negative_keywords` | microsoft_ads_read | Wants the negative keywords on a Microsoft Advertising campaign or ad group, or its shared negative keyword lists. |
 | `list_microsoft_portfolio_bid_strategies` | microsoft_ads_read | Wants the portfolio (shared) bid strategies of a Microsoft Advertising account, with their max CPC ceilings, targets and campaigns. |
 | `list_microsoft_uet_tags` | microsoft_ads_read | Wants the Microsoft UET tags and their status, for example to check Microsoft conversion tracking. |
@@ -35,6 +36,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `create_microsoft_ad_group` | microsoft_ads_create | Wants a new ad group in a Microsoft Advertising campaign; it is created paused. |
 | `create_microsoft_campaign` | microsoft_ads_create | Wants a new Microsoft Advertising campaign; it is created paused. |
 | `create_microsoft_conversion_goal` | microsoft_ads_create | Wants a URL-based Microsoft Advertising conversion goal on a UET tag. |
+| `create_microsoft_label` | microsoft_ads_create | Wants a new label in Microsoft Advertising. |
 | `create_microsoft_portfolio_bid_strategy` | microsoft_ads_create | Wants a Microsoft Advertising portfolio bid strategy, for example to put a max CPC ceiling on Maximize Conversions. |
 | `create_microsoft_remarketing_list` | microsoft_ads_create | Wants a Microsoft Advertising remarketing audience of visitors of a page. |
 | `create_microsoft_responsive_search_ad` | microsoft_ads_create | Wants a new responsive search ad in a Microsoft Advertising ad group. |
@@ -53,6 +55,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | `add_microsoft_demographic_target` | microsoft_ads_edit | Wants an age or gender bid adjustment in Microsoft Advertising. |
 | `add_microsoft_device_target` | microsoft_ads_edit | Wants device bid adjustments on a Microsoft Advertising campaign. |
 | `add_microsoft_location_target` | microsoft_ads_edit | Wants to add a location target to a Microsoft Advertising campaign. |
+| `apply_microsoft_labels` | microsoft_ads_edit | Wants to put labels on Microsoft Advertising campaigns, ad groups, ads or keywords, or take them off. |
 | `assign_microsoft_portfolio_bid_strategy` | microsoft_ads_edit | Wants to move a Microsoft Advertising campaign into a portfolio bid strategy or out of it. |
 | `attach_microsoft_negative_list` | microsoft_ads_edit | Wants to attach a shared negative keyword list to Microsoft Advertising campaigns, or detach it. |
 | `delete_microsoft_audience` | microsoft_ads_edit | Wants to delete a Microsoft Advertising audience. |

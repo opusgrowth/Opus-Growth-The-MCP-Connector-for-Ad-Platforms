@@ -3,6 +3,9 @@
 Product milestones for Opus Growth, the MCP connector for ad platforms.
 
 ## 2026-12
+- **Pinterest Ads:** connect Pinterest ad accounts to read reports, search trends and keyword volumes, create campaigns
+  and ads from Pins the account already has, and change budgets, bids and targeting.
+- **Plugin 2.0.21:** adds the Pinterest Ads skill, and updates the operation lists of the other skills.
 - **Claude plugin 2.0.20:** the plugin connects to `https://mcp.opus-growth.com/mcp/claude` again, the same server
   as the Opus Growth connector in Claude's directory. That connection no longer offers the steps that take a
   password, code or key for another service (contact-form mailbox setup, Business Profile verification codes and the

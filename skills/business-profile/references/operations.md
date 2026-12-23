@@ -36,6 +36,7 @@ Generated from the tools' own descriptions. "Tool" is the platform tool that run
 | Operation | Tool | Use it when |
 |---|---|---|
 | `gbp_create_post` | business_profile_edit | Wants to publish an update post on their Google Business Profile. |
+| `gbp_delete_photo` | business_profile_edit | Wants to permanently delete a photo from their Google Business Profile. |
 | `gbp_delete_post` | business_profile_edit | Wants to permanently delete a Google Business Profile post. |
 | `gbp_manage_services` | business_profile_edit | Wants to read or change the services list on a Google Business Profile. |
 | `gbp_reply_review` | business_profile_edit | Wants to write or update a public reply to a Google review. |
