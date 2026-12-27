@@ -61,11 +61,7 @@ The AI reads your reports, finds waste, and even builds campaigns, but **campaig
 
 **As a Cursor plugin:** this repository is a Cursor plugin (`.cursor-plugin/plugin.json`). It adds the connector and a skill that explains how to read reports and apply changes safely.
 
-### Install in your editor or CLI
-
-Opus Growth is a remote MCP server (Streamable HTTP, OAuth sign-in). Nothing is installed or run on your computer: each client only stores the server URL and opens a browser window for the Opus Growth sign-in on first use.
-
-**Cursor:** [Add to Cursor](https://cursor.com/en/install-mcp?name=opus-growth&config=eyJ1cmwiOiJodHRwczovL21jcC5vcHVzLWdyb3d0aC5jb20vbWNwIn0%3D), or add this to `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
+**In config-based clients (Cursor, Claude Code):**
 
 ```json
 {
@@ -77,46 +73,7 @@ Opus Growth is a remote MCP server (Streamable HTTP, OAuth sign-in). Nothing is 
 }
 ```
 
-**VS Code:** [Add to VS Code](https://vscode.dev/redirect/mcp/install?name=opus-growth&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fmcp.opus-growth.com%2Fmcp%22%7D), or add this to `.vscode/mcp.json` (workspace) or your user `mcp.json` (Command Palette: *MCP: Open User Configuration*). VS Code names the key `servers`, not `mcpServers`:
-
-```json
-{
-  "servers": {
-    "opus-growth": {
-      "type": "http",
-      "url": "https://mcp.opus-growth.com/mcp"
-    }
-  }
-}
-```
-
-**Claude Code:** add this to `.mcp.json` in your project, then sign in with `/mcp`. The `type` field is required for a remote server:
-
-```json
-{
-  "mcpServers": {
-    "opus-growth": {
-      "type": "http",
-      "url": "https://mcp.opus-growth.com/mcp"
-    }
-  }
-}
-```
-
-**Codex:**
-
-```bash
-codex mcp add opus-growth --url https://mcp.opus-growth.com/mcp
-codex mcp login opus-growth
-```
-
-**Gemini CLI:**
-
-```bash
-gemini mcp add --transport http opus-growth https://mcp.opus-growth.com/mcp
-```
-
-**n8n and other MCP apps:** add a new remote MCP server, choose Streamable HTTP as the transport, enter `https://mcp.opus-growth.com/mcp` and sign in with your Opus Growth account when the app opens the browser. If you run n8n on your own domain, add its address in the Opus Growth panel first (AI apps > Self-hosted n8n); n8n Cloud needs no extra step.
+Setup steps for each app (Cursor, VS Code, Claude Code, Codex, Gemini CLI, n8n) are on [opus-growth.com/mcp-server](https://opus-growth.com/mcp-server/#kurulum).
 
 Your connector URL is **`https://mcp.opus-growth.com/mcp`**, setup takes a few minutes.
 
